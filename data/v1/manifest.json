@@ -1,0 +1,64 @@
+{
+  "version": "v1",
+  "generated_utc": "2026-12-05T01:06:01Z",
+  "source_db": "volleyball_stats_v2.db",
+  "sharding_strategy": {
+    "player_shards": "bucketed_250_per_file",
+    "shard_count": 120,
+    "team_standings": "by_league_id",
+    "team_profiles": "one_file_per_team_id",
+    "leaderboards": "precomputed_top_100_per_league_season_position",
+    "projections_chunk_rows": 8000,
+    "lookup_field_in_index": "sh"
+  },
+  "counts": {
+    "players": 29778,
+    "season_rows": 68224,
+    "teams": 1482,
+    "team_files": 1482,
+    "leagues": 10,
+    "leaderboard_files": 86,
+    "projection_rows": 177753,
+    "historical_projection_rows": 115602,
+    "backtest_rows": 137,
+    "players_with_comps": 29777,
+    "players_with_match_splits": 21292,
+    "total_files_generated": 2056,
+    "total_gzip_mb": 69.49
+  },
+  "files": {
+    "players_index": "index/players.json.gz",
+    "teams_index": "index/teams.json.gz",
+    "player_shard_pattern": "players/{sh}.json.gz",
+    "team_standings_pattern": "teams/standings/{sh}.json.gz",
+    "team_detail_pattern": "teams/by_id/{team_id}.json.gz",
+    "leaderboards_index": "leaderboards/index.json.gz",
+    "leaderboards_season_pattern": "leaderboards/league_{league_id}_{season_id}.json.gz",
+    "leaderboards_career_pattern": "leaderboards/career_league_{league_id}.json.gz",
+    "leagues": "leagues/leagues.json.gz",
+    "projections_index": "projections/index.json.gz",
+    "aging_curves": "projections/aging_curves.json.gz",
+    "backtest_metrics": "projections/backtest_metrics.json.gz",
+    "comps_shard_pattern": "comps/{sh}.json.gz",
+    "splits_shard_pattern": "splits/{sh}.json.gz"
+  },
+  "data_notes": {
+    "null_means_unavailable": true,
+    "data_tier_is_season_dependent": true,
+    "sv_league_2024_2025_setpaa_is_null": true,
+    "poland_excluded_until_v3": true,
+    "unavailable_fields": [
+      "swing_hand",
+      "serve_hand",
+      "spike_touch",
+      "block_touch",
+      "weight_lb",
+      "headshot_url",
+      "front_back_row_usage",
+      "injury_availability_factor",
+      "international_national_team_tournaments",
+      "rules_notes",
+      "travel_load"
+    ]
+  }
+}
