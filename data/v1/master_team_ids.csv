@@ -1,0 +1,1681 @@
+﻿Team_ID,canonical_team_name,League_ID,league,division,conference
+TM_0001,Albany,1,NCAA,DI,AMERICA EAST
+TM_0002,Binghamton,1,NCAA,DI,AMERICA EAST
+TM_0003,Bryant,1,NCAA,DI,AMERICA EAST
+TM_0004,Maine,1,NCAA,DI,AMERICA EAST
+TM_0005,Maryland-Baltimore County,1,NCAA,DI,AMERICA EAST
+TM_0006,Massachusetts-Lowell,1,NCAA,DI,AMERICA EAST
+TM_0007,New Hampshire,1,NCAA,DI,AMERICA EAST
+TM_0008,New Jersey Tech,1,NCAA,DI,AMERICA EAST
+TM_0009,Vermont,1,NCAA,DI,AMERICA EAST
+TM_0010,Alabama-Birmingham,1,NCAA,DI,AMERICAN
+TM_0011,East Carolina,1,NCAA,DI,AMERICAN
+TM_0012,Florida Atlantic,1,NCAA,DI,AMERICAN
+TM_0013,Memphis,1,NCAA,DI,AMERICAN
+TM_0014,North Carolina-Charlotte,1,NCAA,DI,AMERICAN
+TM_0015,North Texas,1,NCAA,DI,AMERICAN
+TM_0016,Rice,1,NCAA,DI,AMERICAN
+TM_0017,South Florida,1,NCAA,DI,AMERICAN
+TM_0018,Temple,1,NCAA,DI,AMERICAN
+TM_0019,Texas-San Antonio,1,NCAA,DI,AMERICAN
+TM_0020,Tulane,1,NCAA,DI,AMERICAN
+TM_0021,Tulsa,1,NCAA,DI,AMERICAN
+TM_0022,Wichita State,1,NCAA,DI,AMERICAN
+TM_0023,Davidson,1,NCAA,DI,ATLANTIC 10
+TM_0024,Dayton,1,NCAA,DI,ATLANTIC 10
+TM_0025,Duquesne,1,NCAA,DI,ATLANTIC 10
+TM_0026,Fordham,1,NCAA,DI,ATLANTIC 10
+TM_0027,George Mason,1,NCAA,DI,ATLANTIC 10
+TM_0028,George Washington,1,NCAA,DI,ATLANTIC 10
+TM_0029,La Salle,1,NCAA,DI,ATLANTIC 10
+TM_0030,Loyola-Chicago,1,NCAA,DI,ATLANTIC 10
+TM_0031,Rhode Island,1,NCAA,DI,ATLANTIC 10
+TM_0032,Richmond,1,NCAA,DI,ATLANTIC 10
+TM_0033,Saint Louis U,1,NCAA,DI,ATLANTIC 10
+TM_0034,St Joseph's,1,NCAA,DI,ATLANTIC 10
+TM_0035,St. Bonaventure,1,NCAA,DI,ATLANTIC 10
+TM_0036,Virginia Commonwealth,1,NCAA,DI,ATLANTIC 10
+TM_0037,Boston College,1,NCAA,DI,ATLANTIC COAST (ACC)
+TM_0038,Clemson,1,NCAA,DI,ATLANTIC COAST (ACC)
+TM_0039,Duke,1,NCAA,DI,ATLANTIC COAST (ACC)
+TM_0040,Florida State,1,NCAA,DI,ATLANTIC COAST (ACC)
+TM_0041,Georgia Tech,1,NCAA,DI,ATLANTIC COAST (ACC)
+TM_0042,Louisville,1,NCAA,DI,ATLANTIC COAST (ACC)
+TM_0043,Miami,1,NCAA,DI,ATLANTIC COAST (ACC)
+TM_0044,North Carolina,1,NCAA,DI,ATLANTIC COAST (ACC)
+TM_0045,North Carolina State,1,NCAA,DI,ATLANTIC COAST (ACC)
+TM_0046,Notre Dame,1,NCAA,DI,ATLANTIC COAST (ACC)
+TM_0047,Pittsburgh,1,NCAA,DI,ATLANTIC COAST (ACC)
+TM_0048,Southern Methodist,1,NCAA,DI,ATLANTIC COAST (ACC)
+TM_0049,Stanford,1,NCAA,DI,ATLANTIC COAST (ACC)
+TM_0050,Syracuse,1,NCAA,DI,ATLANTIC COAST (ACC)
+TM_0051,UC Berkeley,1,NCAA,DI,ATLANTIC COAST (ACC)
+TM_0052,Virginia,1,NCAA,DI,ATLANTIC COAST (ACC)
+TM_0053,Virginia Tech,1,NCAA,DI,ATLANTIC COAST (ACC)
+TM_0054,Wake Forest,1,NCAA,DI,ATLANTIC COAST (ACC)
+TM_0055,Austin Peay,1,NCAA,DI,ATLANTIC SUN
+TM_0056,Bellarmine,1,NCAA,DI,ATLANTIC SUN
+TM_0057,Central Arkansas,1,NCAA,DI,ATLANTIC SUN
+TM_0058,Eastern Kentucky,1,NCAA,DI,ATLANTIC SUN
+TM_0059,Florida Gulf Coast,1,NCAA,DI,ATLANTIC SUN
+TM_0060,Jacksonville,1,NCAA,DI,ATLANTIC SUN
+TM_0061,Lipscomb,1,NCAA,DI,ATLANTIC SUN
+TM_0062,North Alabama,1,NCAA,DI,ATLANTIC SUN
+TM_0063,North Florida,1,NCAA,DI,ATLANTIC SUN
+TM_0064,Queens,1,NCAA,DI,ATLANTIC SUN
+TM_0065,Stetson U,1,NCAA,DI,ATLANTIC SUN
+TM_0066,West Georgia,1,NCAA,DI,ATLANTIC SUN
+TM_0067,Illinois,1,NCAA,DI,BIG 10
+TM_0068,Indiana,1,NCAA,DI,BIG 10
+TM_0069,Iowa,1,NCAA,DI,BIG 10
+TM_0070,Maryland,1,NCAA,DI,BIG 10
+TM_0071,Michigan,1,NCAA,DI,BIG 10
+TM_0072,Michigan State,1,NCAA,DI,BIG 10
+TM_0073,Minnesota,1,NCAA,DI,BIG 10
+TM_0074,Nebraska,1,NCAA,DI,BIG 10
+TM_0075,Northwestern,1,NCAA,DI,BIG 10
+TM_0076,Ohio State,1,NCAA,DI,BIG 10
+TM_0077,Oregon,1,NCAA,DI,BIG 10
+TM_0078,Penn State,1,NCAA,DI,BIG 10
+TM_0079,Purdue,1,NCAA,DI,BIG 10
+TM_0080,Rutgers,1,NCAA,DI,BIG 10
+TM_0081,UCLA,1,NCAA,DI,BIG 10
+TM_0082,USC,1,NCAA,DI,BIG 10
+TM_0083,Washington,1,NCAA,DI,BIG 10
+TM_0084,Wisconsin,1,NCAA,DI,BIG 10
+TM_0085,Arizona,1,NCAA,DI,BIG 12
+TM_0086,Arizona State,1,NCAA,DI,BIG 12
+TM_0087,BYU,1,NCAA,DI,BIG 12
+TM_0088,Baylor,1,NCAA,DI,BIG 12
+TM_0089,Central Florida,1,NCAA,DI,BIG 12
+TM_0090,Cincinnati,1,NCAA,DI,BIG 12
+TM_0091,Colorado,1,NCAA,DI,BIG 12
+TM_0092,Houston,1,NCAA,DI,BIG 12
+TM_0093,Iowa State,1,NCAA,DI,BIG 12
+TM_0094,Kansas,1,NCAA,DI,BIG 12
+TM_0095,Kansas State,1,NCAA,DI,BIG 12
+TM_0096,Oklahoma State,1,NCAA,DI,BIG 12
+TM_0097,Texas Christian,1,NCAA,DI,BIG 12
+TM_0098,Texas Tech,1,NCAA,DI,BIG 12
+TM_0099,Utah,1,NCAA,DI,BIG 12
+TM_0100,West Virginia,1,NCAA,DI,BIG 12
+TM_0101,Butler,1,NCAA,DI,BIG EAST
+TM_0102,Connecticut,1,NCAA,DI,BIG EAST
+TM_0103,Creighton,1,NCAA,DI,BIG EAST
+TM_0104,DePaul,1,NCAA,DI,BIG EAST
+TM_0105,Georgetown,1,NCAA,DI,BIG EAST
+TM_0106,Marquette,1,NCAA,DI,BIG EAST
+TM_0107,Providence,1,NCAA,DI,BIG EAST
+TM_0108,Seton Hall,1,NCAA,DI,BIG EAST
+TM_0109,St John's,1,NCAA,DI,BIG EAST
+TM_0110,Villanova,1,NCAA,DI,BIG EAST
+TM_0111,Xavier,1,NCAA,DI,BIG EAST
+TM_0112,Eastern Washington,1,NCAA,DI,BIG SKY
+TM_0113,Idaho,1,NCAA,DI,BIG SKY
+TM_0114,Idaho State,1,NCAA,DI,BIG SKY
+TM_0115,Montana,1,NCAA,DI,BIG SKY
+TM_0116,Montana State,1,NCAA,DI,BIG SKY
+TM_0117,Northern Arizona,1,NCAA,DI,BIG SKY
+TM_0118,Northern Colorado,1,NCAA,DI,BIG SKY
+TM_0119,Portland State,1,NCAA,DI,BIG SKY
+TM_0120,Sacramento State,1,NCAA,DI,BIG SKY
+TM_0121,Weber State,1,NCAA,DI,BIG SKY
+TM_0122,Charleston Southern,1,NCAA,DI,BIG SOUTH
+TM_0123,Gardner-Webb,1,NCAA,DI,BIG SOUTH
+TM_0124,High Point,1,NCAA,DI,BIG SOUTH
+TM_0125,Longwood,1,NCAA,DI,BIG SOUTH
+TM_0126,North Carolina-Asheville,1,NCAA,DI,BIG SOUTH
+TM_0127,Presbyterian,1,NCAA,DI,BIG SOUTH
+TM_0128,Radford,1,NCAA,DI,BIG SOUTH
+TM_0129,South Carolina Upstate,1,NCAA,DI,BIG SOUTH
+TM_0130,Winthrop,1,NCAA,DI,BIG SOUTH
+TM_0131,CS Bakersfield,1,NCAA,DI,BIG WEST
+TM_0132,CS Fullerton,1,NCAA,DI,BIG WEST
+TM_0133,CS Northridge,1,NCAA,DI,BIG WEST
+TM_0134,Cal Poly SLO,1,NCAA,DI,BIG WEST
+TM_0135,Hawaii Manoa,1,NCAA,DI,BIG WEST
+TM_0136,Long Beach State,1,NCAA,DI,BIG WEST
+TM_0137,UC Davis,1,NCAA,DI,BIG WEST
+TM_0138,UC Irvine,1,NCAA,DI,BIG WEST
+TM_0139,UC Riverside,1,NCAA,DI,BIG WEST
+TM_0140,UC San Diego,1,NCAA,DI,BIG WEST
+TM_0141,UC Santa Barbara,1,NCAA,DI,BIG WEST
+TM_0142,Delaware,1,NCAA,DI,C-USA
+TM_0143,Florida International,1,NCAA,DI,C-USA
+TM_0144,Jacksonville State,1,NCAA,DI,C-USA
+TM_0145,Kennesaw State,1,NCAA,DI,C-USA
+TM_0146,Liberty,1,NCAA,DI,C-USA
+TM_0147,Louisiana Tech,1,NCAA,DI,C-USA
+TM_0148,Middle Tennessee State,1,NCAA,DI,C-USA
+TM_0149,Missouri State,1,NCAA,DI,C-USA
+TM_0150,New Mexico State,1,NCAA,DI,C-USA
+TM_0151,Sam Houston State,1,NCAA,DI,C-USA
+TM_0152,Texas-El Paso,1,NCAA,DI,C-USA
+TM_0153,Western Kentucky,1,NCAA,DI,C-USA
+TM_0154,Campbell,1,NCAA,DI,COLONIAL (CAA)
+TM_0155,Charleston,1,NCAA,DI,COLONIAL (CAA)
+TM_0156,Elon,1,NCAA,DI,COLONIAL (CAA)
+TM_0157,Hampton,1,NCAA,DI,COLONIAL (CAA)
+TM_0158,Hofstra,1,NCAA,DI,COLONIAL (CAA)
+TM_0159,Monmouth,1,NCAA,DI,COLONIAL (CAA)
+TM_0160,North Carolina A&T,1,NCAA,DI,COLONIAL (CAA)
+TM_0161,North Carolina-Wilmington,1,NCAA,DI,COLONIAL (CAA)
+TM_0162,Northeastern,1,NCAA,DI,COLONIAL (CAA)
+TM_0163,Stony Brook,1,NCAA,DI,COLONIAL (CAA)
+TM_0164,Towson,1,NCAA,DI,COLONIAL (CAA)
+TM_0165,William & Mary,1,NCAA,DI,COLONIAL (CAA)
+TM_0166,Cleveland State,1,NCAA,DI,HORIZON
+TM_0167,Detroit Mercy,1,NCAA,DI,HORIZON
+TM_0168,Indiana University Indianapolis,1,NCAA,DI,HORIZON
+TM_0169,Northern Kentucky,1,NCAA,DI,HORIZON
+TM_0170,Oakland University,1,NCAA,DI,HORIZON
+TM_0171,Purdue University Fort Wayne,1,NCAA,DI,HORIZON
+TM_0172,Robert Morris,1,NCAA,DI,HORIZON
+TM_0173,Wisconsin-Green Bay,1,NCAA,DI,HORIZON
+TM_0174,Wisconsin-Milwaukee,1,NCAA,DI,HORIZON
+TM_0175,Wright State,1,NCAA,DI,HORIZON
+TM_0176,Youngstown State,1,NCAA,DI,HORIZON
+TM_0177,Brown,1,NCAA,DI,IVY LEAGUE
+TM_0178,Columbia,1,NCAA,DI,IVY LEAGUE
+TM_0179,Cornell,1,NCAA,DI,IVY LEAGUE
+TM_0180,Dartmouth,1,NCAA,DI,IVY LEAGUE
+TM_0181,Harvard,1,NCAA,DI,IVY LEAGUE
+TM_0182,Penn,1,NCAA,DI,IVY LEAGUE
+TM_0183,Princeton,1,NCAA,DI,IVY LEAGUE
+TM_0184,Yale,1,NCAA,DI,IVY LEAGUE
+TM_0185,Canisius,1,NCAA,DI,METRO ATLANTIC (MAAC)
+TM_0186,Fairfield,1,NCAA,DI,METRO ATLANTIC (MAAC)
+TM_0187,Iona,1,NCAA,DI,METRO ATLANTIC (MAAC)
+TM_0188,Manhattan,1,NCAA,DI,METRO ATLANTIC (MAAC)
+TM_0189,Marist,1,NCAA,DI,METRO ATLANTIC (MAAC)
+TM_0190,Merrimack,1,NCAA,DI,METRO ATLANTIC (MAAC)
+TM_0191,Mt St. Mary's,1,NCAA,DI,METRO ATLANTIC (MAAC)
+TM_0192,Niagara,1,NCAA,DI,METRO ATLANTIC (MAAC)
+TM_0193,Quinnipiac,1,NCAA,DI,METRO ATLANTIC (MAAC)
+TM_0194,Rider,1,NCAA,DI,METRO ATLANTIC (MAAC)
+TM_0195,Sacred Heart,1,NCAA,DI,METRO ATLANTIC (MAAC)
+TM_0196,Siena,1,NCAA,DI,METRO ATLANTIC (MAAC)
+TM_0197,St Peter's,1,NCAA,DI,METRO ATLANTIC (MAAC)
+TM_0198,Akron,1,NCAA,DI,MID-AMERICAN (MAC)
+TM_0199,Ball State,1,NCAA,DI,MID-AMERICAN (MAC)
+TM_0200,Bowling Green,1,NCAA,DI,MID-AMERICAN (MAC)
+TM_0201,Buffalo,1,NCAA,DI,MID-AMERICAN (MAC)
+TM_0202,Central Michigan,1,NCAA,DI,MID-AMERICAN (MAC)
+TM_0203,Eastern Michigan,1,NCAA,DI,MID-AMERICAN (MAC)
+TM_0204,Kent State,1,NCAA,DI,MID-AMERICAN (MAC)
+TM_0205,Massachusetts-Amherst,1,NCAA,DI,MID-AMERICAN (MAC)
+TM_0206,Miami - Ohio,1,NCAA,DI,MID-AMERICAN (MAC)
+TM_0207,Northern Illinois,1,NCAA,DI,MID-AMERICAN (MAC)
+TM_0208,Ohio,1,NCAA,DI,MID-AMERICAN (MAC)
+TM_0209,Toledo,1,NCAA,DI,MID-AMERICAN (MAC)
+TM_0210,Western Michigan,1,NCAA,DI,MID-AMERICAN (MAC)
+TM_0211,Coppin State,1,NCAA,DI,MID-EASTERN (MEAC)
+TM_0212,Delaware State,1,NCAA,DI,MID-EASTERN (MEAC)
+TM_0213,Howard,1,NCAA,DI,MID-EASTERN (MEAC)
+TM_0214,Maryland-Eastern Shore,1,NCAA,DI,MID-EASTERN (MEAC)
+TM_0215,Morgan State,1,NCAA,DI,MID-EASTERN (MEAC)
+TM_0216,Norfolk State,1,NCAA,DI,MID-EASTERN (MEAC)
+TM_0217,North Carolina Central,1,NCAA,DI,MID-EASTERN (MEAC)
+TM_0218,South Carolina State,1,NCAA,DI,MID-EASTERN (MEAC)
+TM_0219,Belmont,1,NCAA,DI,MISSOURI VALLEY (MVC)
+TM_0220,Bradley,1,NCAA,DI,MISSOURI VALLEY (MVC)
+TM_0221,Drake,1,NCAA,DI,MISSOURI VALLEY (MVC)
+TM_0222,Evansville,1,NCAA,DI,MISSOURI VALLEY (MVC)
+TM_0223,Illinois State,1,NCAA,DI,MISSOURI VALLEY (MVC)
+TM_0224,Illinois-Chicago,1,NCAA,DI,MISSOURI VALLEY (MVC)
+TM_0225,Indiana State,1,NCAA,DI,MISSOURI VALLEY (MVC)
+TM_0226,Murray State,1,NCAA,DI,MISSOURI VALLEY (MVC)
+TM_0227,Northern Iowa,1,NCAA,DI,MISSOURI VALLEY (MVC)
+TM_0228,Southern Illinois-Carbondale,1,NCAA,DI,MISSOURI VALLEY (MVC)
+TM_0229,Valparaiso,1,NCAA,DI,MISSOURI VALLEY (MVC)
+TM_0230,Air Force,1,NCAA,DI,MOUNTAIN WEST (MWC)
+TM_0231,Grand Canyon,1,NCAA,DI,MOUNTAIN WEST (MWC)
+TM_0232,Nevada-Las Vegas,1,NCAA,DI,MOUNTAIN WEST (MWC)
+TM_0233,Nevada-Reno,1,NCAA,DI,MOUNTAIN WEST (MWC)
+TM_0234,New Mexico,1,NCAA,DI,MOUNTAIN WEST (MWC)
+TM_0235,San Jose State,1,NCAA,DI,MOUNTAIN WEST (MWC)
+TM_0236,Wyoming,1,NCAA,DI,MOUNTAIN WEST (MWC)
+TM_0237,Central Connecticut,1,NCAA,DI,NORTHEAST (NEC)
+TM_0238,Chicago State,1,NCAA,DI,NORTHEAST (NEC)
+TM_0239,Fairleigh Dickinson-Metro,1,NCAA,DI,NORTHEAST (NEC)
+TM_0240,Le Moyne,1,NCAA,DI,NORTHEAST (NEC)
+TM_0241,Long Island University,1,NCAA,DI,NORTHEAST (NEC)
+TM_0242,St Francis U,1,NCAA,DI,NORTHEAST (NEC)
+TM_0243,Stonehill,1,NCAA,DI,NORTHEAST (NEC)
+TM_0244,Wagner,1,NCAA,DI,NORTHEAST (NEC)
+TM_0245,Arkansas-Little Rock,1,NCAA,DI,OHIO VALLEY (OVC)
+TM_0246,Eastern Illinois,1,NCAA,DI,OHIO VALLEY (OVC)
+TM_0247,Lindenwood,1,NCAA,DI,OHIO VALLEY (OVC)
+TM_0248,Morehead State,1,NCAA,DI,OHIO VALLEY (OVC)
+TM_0249,Southeast Missouri State,1,NCAA,DI,OHIO VALLEY (OVC)
+TM_0250,Southern Illinois-Edwardsville,1,NCAA,DI,OHIO VALLEY (OVC)
+TM_0251,Southern Indiana,1,NCAA,DI,OHIO VALLEY (OVC)
+TM_0252,Tennessee State,1,NCAA,DI,OHIO VALLEY (OVC)
+TM_0253,Tennessee Tech,1,NCAA,DI,OHIO VALLEY (OVC)
+TM_0254,Tennessee-Martin,1,NCAA,DI,OHIO VALLEY (OVC)
+TM_0255,Western Illinois,1,NCAA,DI,OHIO VALLEY (OVC)
+TM_0256,Boise State,1,NCAA,DI,PAC-12
+TM_0257,Colorado State,1,NCAA,DI,PAC-12
+TM_0258,Fresno State,1,NCAA,DI,PAC-12
+TM_0259,Gonzaga,1,NCAA,DI,PAC-12
+TM_0260,Oregon State,1,NCAA,DI,PAC-12
+TM_0261,San Diego State,1,NCAA,DI,PAC-12
+TM_0262,Texas State,1,NCAA,DI,PAC-12
+TM_0263,Utah State,1,NCAA,DI,PAC-12
+TM_0264,Washington State,1,NCAA,DI,PAC-12
+TM_0265,American,1,NCAA,DI,PATRIOT LEAGUE
+TM_0266,Army,1,NCAA,DI,PATRIOT LEAGUE
+TM_0267,Boston University,1,NCAA,DI,PATRIOT LEAGUE
+TM_0268,Bucknell,1,NCAA,DI,PATRIOT LEAGUE
+TM_0269,Colgate,1,NCAA,DI,PATRIOT LEAGUE
+TM_0270,Holy Cross,1,NCAA,DI,PATRIOT LEAGUE
+TM_0271,Lafayette,1,NCAA,DI,PATRIOT LEAGUE
+TM_0272,Lehigh,1,NCAA,DI,PATRIOT LEAGUE
+TM_0273,Loyola,1,NCAA,DI,PATRIOT LEAGUE
+TM_0274,Navy,1,NCAA,DI,PATRIOT LEAGUE
+TM_0275,Alabama,1,NCAA,DI,SOUTHEASTERN (SEC)
+TM_0276,Arkansas,1,NCAA,DI,SOUTHEASTERN (SEC)
+TM_0277,Auburn,1,NCAA,DI,SOUTHEASTERN (SEC)
+TM_0278,Florida,1,NCAA,DI,SOUTHEASTERN (SEC)
+TM_0279,Georgia,1,NCAA,DI,SOUTHEASTERN (SEC)
+TM_0280,Kentucky,1,NCAA,DI,SOUTHEASTERN (SEC)
+TM_0281,LSU,1,NCAA,DI,SOUTHEASTERN (SEC)
+TM_0282,Mississippi,1,NCAA,DI,SOUTHEASTERN (SEC)
+TM_0283,Mississippi State,1,NCAA,DI,SOUTHEASTERN (SEC)
+TM_0284,Missouri,1,NCAA,DI,SOUTHEASTERN (SEC)
+TM_0285,Oklahoma,1,NCAA,DI,SOUTHEASTERN (SEC)
+TM_0286,South Carolina,1,NCAA,DI,SOUTHEASTERN (SEC)
+TM_0287,Tennessee,1,NCAA,DI,SOUTHEASTERN (SEC)
+TM_0288,Texas,1,NCAA,DI,SOUTHEASTERN (SEC)
+TM_0289,Texas A&M,1,NCAA,DI,SOUTHEASTERN (SEC)
+TM_0290,Vanderbilt,1,NCAA,DI,SOUTHEASTERN (SEC)
+TM_0291,East Tennessee State,1,NCAA,DI,SOUTHERN (SOCON)
+TM_0292,Furman,1,NCAA,DI,SOUTHERN (SOCON)
+TM_0293,Mercer,1,NCAA,DI,SOUTHERN (SOCON)
+TM_0294,North Carolina-Greensboro,1,NCAA,DI,SOUTHERN (SOCON)
+TM_0295,Samford,1,NCAA,DI,SOUTHERN (SOCON)
+TM_0296,Tennessee-Chattanooga,1,NCAA,DI,SOUTHERN (SOCON)
+TM_0297,The Citadel,1,NCAA,DI,SOUTHERN (SOCON)
+TM_0298,VMI,1,NCAA,DI,SOUTHERN (SOCON)
+TM_0299,Western Carolina,1,NCAA,DI,SOUTHERN (SOCON)
+TM_0300,Wofford,1,NCAA,DI,SOUTHERN (SOCON)
+TM_0301,East Texas A&M,1,NCAA,DI,SOUTHLAND (SLC)
+TM_0302,Houston Christian,1,NCAA,DI,SOUTHLAND (SLC)
+TM_0303,Incarnate Word,1,NCAA,DI,SOUTHLAND (SLC)
+TM_0304,Lamar,1,NCAA,DI,SOUTHLAND (SLC)
+TM_0305,McNeese State,1,NCAA,DI,SOUTHLAND (SLC)
+TM_0306,New Orleans,1,NCAA,DI,SOUTHLAND (SLC)
+TM_0307,Nicholls State,1,NCAA,DI,SOUTHLAND (SLC)
+TM_0308,Northwestern State,1,NCAA,DI,SOUTHLAND (SLC)
+TM_0309,Southeast Louisiana,1,NCAA,DI,SOUTHLAND (SLC)
+TM_0310,Stephen F. Austin,1,NCAA,DI,SOUTHLAND (SLC)
+TM_0311,Texas A&M-Corpus Christi,1,NCAA,DI,SOUTHLAND (SLC)
+TM_0312,Texas-Rio Grande Valley,1,NCAA,DI,SOUTHLAND (SLC)
+TM_0313,Alabama A&M,1,NCAA,DI,SOUTHWESTERN (SWAC)
+TM_0314,Alabama State,1,NCAA,DI,SOUTHWESTERN (SWAC)
+TM_0315,Alcorn State,1,NCAA,DI,SOUTHWESTERN (SWAC)
+TM_0316,Arkansas-Pine Bluff,1,NCAA,DI,SOUTHWESTERN (SWAC)
+TM_0317,Bethune-Cookman,1,NCAA,DI,SOUTHWESTERN (SWAC)
+TM_0318,Florida A&M,1,NCAA,DI,SOUTHWESTERN (SWAC)
+TM_0319,Grambling State,1,NCAA,DI,SOUTHWESTERN (SWAC)
+TM_0320,Jackson State,1,NCAA,DI,SOUTHWESTERN (SWAC)
+TM_0321,Mississippi Valley State,1,NCAA,DI,SOUTHWESTERN (SWAC)
+TM_0322,Prairie View A&M,1,NCAA,DI,SOUTHWESTERN (SWAC)
+TM_0323,Southern-Baton Rouge,1,NCAA,DI,SOUTHWESTERN (SWAC)
+TM_0324,Texas Southern,1,NCAA,DI,SOUTHWESTERN (SWAC)
+TM_0325,Missouri-Kansas City,1,NCAA,DI,SUMMIT
+TM_0326,Nebraska - Omaha,1,NCAA,DI,SUMMIT
+TM_0327,North Dakota,1,NCAA,DI,SUMMIT
+TM_0328,North Dakota State,1,NCAA,DI,SUMMIT
+TM_0329,Oral Roberts,1,NCAA,DI,SUMMIT
+TM_0330,South Dakota,1,NCAA,DI,SUMMIT
+TM_0331,South Dakota State,1,NCAA,DI,SUMMIT
+TM_0332,St. Thomas,1,NCAA,DI,SUMMIT
+TM_0333,Appalachian State,1,NCAA,DI,SUN BELT
+TM_0334,Arkansas State,1,NCAA,DI,SUN BELT
+TM_0335,Coastal Carolina,1,NCAA,DI,SUN BELT
+TM_0336,Georgia Southern,1,NCAA,DI,SUN BELT
+TM_0337,Georgia State,1,NCAA,DI,SUN BELT
+TM_0338,James Madison,1,NCAA,DI,SUN BELT
+TM_0339,Louisiana-Lafayette,1,NCAA,DI,SUN BELT
+TM_0340,Louisiana-Monroe,1,NCAA,DI,SUN BELT
+TM_0341,Marshall,1,NCAA,DI,SUN BELT
+TM_0342,South Alabama,1,NCAA,DI,SUN BELT
+TM_0343,Southern Mississippi,1,NCAA,DI,SUN BELT
+TM_0344,Troy,1,NCAA,DI,SUN BELT
+TM_0345,Abilene Christian,1,NCAA,DI,WAC
+TM_0346,Cal Baptist,1,NCAA,DI,WAC
+TM_0347,Southern Utah,1,NCAA,DI,WAC
+TM_0348,Tarleton State,1,NCAA,DI,WAC
+TM_0349,Texas-Arlington,1,NCAA,DI,WAC
+TM_0350,Utah Tech,1,NCAA,DI,WAC
+TM_0351,Utah Valley University,1,NCAA,DI,WAC
+TM_0352,Loyola Marymount,1,NCAA,DI,WEST COAST (WCC)
+TM_0353,Pepperdine,1,NCAA,DI,WEST COAST (WCC)
+TM_0354,Portland,1,NCAA,DI,WEST COAST (WCC)
+TM_0355,San Francisco,1,NCAA,DI,WEST COAST (WCC)
+TM_0356,Santa Clara,1,NCAA,DI,WEST COAST (WCC)
+TM_0357,Seattle University,1,NCAA,DI,WEST COAST (WCC)
+TM_0358,St Mary's,1,NCAA,DI,WEST COAST (WCC)
+TM_0359,U of San Diego,1,NCAA,DI,WEST COAST (WCC)
+TM_0360,University of the Pacific,1,NCAA,DI,WEST COAST (WCC)
+TM_0361,Atlanta Vibe,2,MLV,Pro,MLV East
+TM_0362,Columbus Fury,2,MLV,Pro,MLV East
+TM_0363,Grand Rapids Rise,2,MLV,Pro,MLV East
+TM_0364,Indy Ignite,2,MLV,Pro,MLV East
+TM_0365,Orlando Valkyries,2,MLV,Pro,MLV East
+TM_0366,DC Flight,2,MLV,Pro,MLV East
+TM_0367,Dallas Pulse,2,MLV,Pro,MLV West
+TM_0368,Los Angeles Thunder,2,MLV,Pro,MLV West
+TM_0369,Minnesota Forge,2,MLV,Pro,MLV West
+TM_0370,NorCal Rumble,2,MLV,Pro,MLV West
+TM_0371,Omaha Supernovas,2,MLV,Pro,MLV West
+TM_0372,San Diego Mojo,2,MLV,Pro,MLV West
+TM_0373,Vegas Thrill,2,MLV,Pro,MLV West
+TM_0374,LOVB Atlanta,3,LOVB,Pro,LOVB Pro
+TM_0375,LOVB Austin,3,LOVB,Pro,LOVB Pro
+TM_0376,LOVB Houston,3,LOVB,Pro,LOVB Pro
+TM_0377,LOVB Madison,3,LOVB,Pro,LOVB Pro
+TM_0378,LOVB Omaha,3,LOVB,Pro,LOVB Pro
+TM_0379,LOVB Salt Lake,3,LOVB,Pro,LOVB Pro
+TM_0380,LOVB Los Angeles,3,LOVB,Pro,LOVB Pro
+TM_0381,LOVB Minnesota,3,LOVB,Pro,LOVB Pro
+TM_0382,LOVB Nebraska,3,LOVB,Pro,LOVB Pro
+TM_0383,LOVB San Francisco,3,LOVB,Pro,LOVB Pro
+TM_0384,Allianz MTV Stuttgart,4,1. Volleyball Bundesliga Women,Pro,1. Bundesliga Women
+TM_0385,SSC Palmberg Schwerin,4,1. Volleyball Bundesliga Women,Pro,1. Bundesliga Women
+TM_0386,Dresdner SC,4,1. Volleyball Bundesliga Women,Pro,1. Bundesliga Women
+TM_0387,SC Potsdam,4,1. Volleyball Bundesliga Women,Pro,1. Bundesliga Women
+TM_0388,VfB Suhl LOTTO Thüringen,4,1. Volleyball Bundesliga Women,Pro,1. Bundesliga Women
+TM_0389,USC Münster,4,1. Volleyball Bundesliga Women,Pro,1. Bundesliga Women
+TM_0390,Ladies in Black Aachen,4,1. Volleyball Bundesliga Women,Pro,1. Bundesliga Women
+TM_0391,VC Wiesbaden,4,1. Volleyball Bundesliga Women,Pro,1. Bundesliga Women
+TM_0392,Schwarz-Weiß Erfurt,4,1. Volleyball Bundesliga Women,Pro,1. Bundesliga Women
+TM_0393,Binder Blaubären TSV Flacht,4,1. Volleyball Bundesliga Women,Pro,1. Bundesliga Women
+TM_0394,ETV Hamburger Volksbank Volleys,4,1. Volleyball Bundesliga Women,Pro,1. Bundesliga Women
+TM_0395,Skurios Volleys Borken,4,1. Volleyball Bundesliga Women,Pro,1. Bundesliga Women
+TM_0396,Dentil/Praia Clube,5,Superliga Feminina,Pro,Superliga Feminina
+TM_0397,Gerdau Minas,5,Superliga Feminina,Pro,Superliga Feminina
+TM_0398,Osasco São Cristóvão Saúde,5,Superliga Feminina,Pro,Superliga Feminina
+TM_0399,Sesc RJ Flamengo,5,Superliga Feminina,Pro,Superliga Feminina
+TM_0400,Sesi Vôlei Bauru,5,Superliga Feminina,Pro,Superliga Feminina
+TM_0401,Fluminense,5,Superliga Feminina,Pro,Superliga Feminina
+TM_0402,Barueri Volleyball Club,5,Superliga Feminina,Pro,Superliga Feminina
+TM_0403,Unilife Maringá,5,Superliga Feminina,Pro,Superliga Feminina
+TM_0404,Batavo Mackenzie,5,Superliga Feminina,Pro,Superliga Feminina
+TM_0405,Brasília Vôlei,5,Superliga Feminina,Pro,Superliga Feminina
+TM_0406,Renasce Sorocaba,5,Superliga Feminina,Pro,Superliga Feminina
+TM_0407,Tijuca Tênis Clube,5,Superliga Feminina,Pro,Superliga Feminina
+TM_0408,VakıfBank,6,Vodafone Sultanlar Ligi,Pro,Sultanlar Ligi
+TM_0409,Fenerbahçe Medicana,6,Vodafone Sultanlar Ligi,Pro,Sultanlar Ligi
+TM_0410,Eczacıbaşı Dynavit,6,Vodafone Sultanlar Ligi,Pro,Sultanlar Ligi
+TM_0411,Galatasaray Daikin,6,Vodafone Sultanlar Ligi,Pro,Sultanlar Ligi
+TM_0412,Türk Hava Yolları (THY),6,Vodafone Sultanlar Ligi,Pro,Sultanlar Ligi
+TM_0413,Zeren Spor,6,Vodafone Sultanlar Ligi,Pro,Sultanlar Ligi
+TM_0414,Kuzeyboru,6,Vodafone Sultanlar Ligi,Pro,Sultanlar Ligi
+TM_0415,Nilüfer Belediyespor,6,Vodafone Sultanlar Ligi,Pro,Sultanlar Ligi
+TM_0416,Aydın Büyükşehir Belediyespor,6,Vodafone Sultanlar Ligi,Pro,Sultanlar Ligi
+TM_0417,Beşiktaş,6,Vodafone Sultanlar Ligi,Pro,Sultanlar Ligi
+TM_0418,Aras Kargo,6,Vodafone Sultanlar Ligi,Pro,Sultanlar Ligi
+TM_0419,Bahçelievler Belediyespor,6,Vodafone Sultanlar Ligi,Pro,Sultanlar Ligi
+TM_0420,Göztepe,6,Vodafone Sultanlar Ligi,Pro,Sultanlar Ligi
+TM_0421,İlbank,6,Vodafone Sultanlar Ligi,Pro,Sultanlar Ligi
+TM_0422,Gimnasia y Esgrima La Plata,7,Liga Argentina Femenina (LAF),Pro,LAF
+TM_0423,Boca Juniors,7,Liga Argentina Femenina (LAF),Pro,LAF
+TM_0424,River Plate,7,Liga Argentina Femenina (LAF),Pro,LAF
+TM_0425,San Lorenzo,7,Liga Argentina Femenina (LAF),Pro,LAF
+TM_0426,CEF 5 La Rioja,7,Liga Argentina Femenina (LAF),Pro,LAF
+TM_0427,Ferro Carril Oeste,7,Liga Argentina Femenina (LAF),Pro,LAF
+TM_0428,Sonder Rosario,7,Liga Argentina Femenina (LAF),Pro,LAF
+TM_0429,Villa Dora,7,Liga Argentina Femenina (LAF),Pro,LAF
+TM_0430,Banco Provincia La Plata,7,Liga Argentina Femenina (LAF),Pro,LAF
+TM_0431,Vélez Sarsfield,7,Liga Argentina Femenina (LAF),Pro,LAF
+TM_0432,Normal 3 Rosario,7,Liga Argentina Femenina (LAF),Pro,LAF
+TM_0433,Instituto Córdoba,7,Liga Argentina Femenina (LAF),Pro,LAF
+TM_0434,San José Entre Ríos,7,Liga Argentina Femenina (LAF),Pro,LAF
+TM_0435,Estudiantes de La Plata,7,Liga Argentina Femenina (LAF),Pro,LAF
+TM_0436,Náutico Sportivo Avellaneda,7,Liga Argentina Femenina (LAF),Pro,LAF
+TM_0437,Bahía Blanca,8,Liga Nacional de Voleibol Femenina (LNVF),Pro,LNVF
+TM_0438,San Isidro,8,Liga Nacional de Voleibol Femenina (LNVF),Pro,LNVF
+TM_0439,Universitario de Córdoba,8,Liga Nacional de Voleibol Femenina (LNVF),Pro,LNVF
+TM_0440,Levallois Paris Saint-Cloud,9,Ligue A Féminine (Saforelle Power 6),Pro,Ligue A Féminine
+TM_0441,Neptunes de Nantes,9,Ligue A Féminine (Saforelle Power 6),Pro,Ligue A Féminine
+TM_0442,Volero Le Cannet,9,Ligue A Féminine (Saforelle Power 6),Pro,Ligue A Féminine
+TM_0443,Volley Mulhouse Alsace,9,Ligue A Féminine (Saforelle Power 6),Pro,Ligue A Féminine
+TM_0444,Pays d'Aix Venelles,9,Ligue A Féminine (Saforelle Power 6),Pro,Ligue A Féminine
+TM_0445,Vandoeuvre Nancy Volley-Ball,9,Ligue A Féminine (Saforelle Power 6),Pro,Ligue A Féminine
+TM_0446,Terville Florange Olympique Club,9,Ligue A Féminine (Saforelle Power 6),Pro,Ligue A Féminine
+TM_0447,Béziers Angels,9,Ligue A Féminine (Saforelle Power 6),Pro,Ligue A Féminine
+TM_0448,RC Cannes,9,Ligue A Féminine (Saforelle Power 6),Pro,Ligue A Féminine
+TM_0449,Chamalières,9,Ligue A Féminine (Saforelle Power 6),Pro,Ligue A Féminine
+TM_0450,Bordeaux-Mérignac Volley,9,Ligue A Féminine (Saforelle Power 6),Pro,Ligue A Féminine
+TM_0451,VC Marcq-en-Barœul,9,Ligue A Féminine (Saforelle Power 6),Pro,Ligue A Féminine
+TM_0452,France Avenir 2024,9,Ligue A Féminine (Saforelle Power 6),Pro,Ligue A Féminine
+TM_0453,Alianza Lima,10,Liga Peruana de Vóley Femenino,Pro,Liga Peruana
+TM_0454,Universitario de Deportes,10,Liga Peruana de Vóley Femenino,Pro,Liga Peruana
+TM_0455,Regatas Lima,10,Liga Peruana de Vóley Femenino,Pro,Liga Peruana
+TM_0456,Universidad San Martín de Porres,10,Liga Peruana de Vóley Femenino,Pro,Liga Peruana
+TM_0457,Géminis de Comas,10,Liga Peruana de Vóley Femenino,Pro,Liga Peruana
+TM_0458,Circolo Sportivo Italiano,10,Liga Peruana de Vóley Femenino,Pro,Liga Peruana
+TM_0459,Rebaza Acosta,10,Liga Peruana de Vóley Femenino,Pro,Liga Peruana
+TM_0460,Atlético Atenea,10,Liga Peruana de Vóley Femenino,Pro,Liga Peruana
+TM_0461,Deportivo Soan,10,Liga Peruana de Vóley Femenino,Pro,Liga Peruana
+TM_0462,Olva Latino,10,Liga Peruana de Vóley Femenino,Pro,Liga Peruana
+TM_0463,Deportivo Wanka,10,Liga Peruana de Vóley Femenino,Pro,Liga Peruana
+TM_0464,Kazoku No Perú,10,Liga Peruana de Vóley Femenino,Pro,Liga Peruana
+TM_0465,Prosecco Doc Imoco Conegliano,11,Serie A1 (Lega Volley Femminile),Pro,Serie A1
+TM_0466,Savino Del Bene Scandicci,11,Serie A1 (Lega Volley Femminile),Pro,Serie A1
+TM_0467,Numia Vero Volley Milano,11,Serie A1 (Lega Volley Femminile),Pro,Serie A1
+TM_0468,Igor Gorgonzola Novara,11,Serie A1 (Lega Volley Femminile),Pro,Serie A1
+TM_0469,Reale Mutua Fenera Chieri '76,11,Serie A1 (Lega Volley Femminile),Pro,Serie A1
+TM_0470,Megabox Ondulati Del Savio Vallefoglia,11,Serie A1 (Lega Volley Femminile),Pro,Serie A1
+TM_0471,Wash4Green Pinerolo,11,Serie A1 (Lega Volley Femminile),Pro,Serie A1
+TM_0472,Eurotek Uyba Busto Arsizio,11,Serie A1 (Lega Volley Femminile),Pro,Serie A1
+TM_0473,Volley Bergamo 1991,11,Serie A1 (Lega Volley Femminile),Pro,Serie A1
+TM_0474,Honda Olivero Cuneo,11,Serie A1 (Lega Volley Femminile),Pro,Serie A1
+TM_0475,Il Bisonte Firenze,11,Serie A1 (Lega Volley Femminile),Pro,Serie A1
+TM_0476,Bartoccini-Mc Restauri Perugia,11,Serie A1 (Lega Volley Femminile),Pro,Serie A1
+TM_0477,CDA Volley Talmassons FVG,11,Serie A1 (Lega Volley Femminile),Pro,Serie A1
+TM_0478,Smi Roma Volley,11,Serie A1 (Lega Volley Femminile),Pro,Serie A1
+TM_0491,NEC Red Rockets Kawasaki,13,SV.League Women,Pro,SV.League
+TM_0492,Osaka Marvelous,13,SV.League Women,Pro,SV.League
+TM_0493,Saitama Ageo Medics,13,SV.League Women,Pro,SV.League
+TM_0494,Denso Airybees,13,SV.League Women,Pro,SV.League
+TM_0495,Hisamitsu Springs,13,SV.League Women,Pro,SV.League
+TM_0496,Victorina Himeji,13,SV.League Women,Pro,SV.League
+TM_0497,Toray Arrows Shiga,13,SV.League Women,Pro,SV.League
+TM_0498,Queenseis Kariya,13,SV.League Women,Pro,SV.League
+TM_0499,Astemo Rivale Ibaraki,13,SV.League Women,Pro,SV.League
+TM_0500,Okayama Seagulls,13,SV.League Women,Pro,SV.League
+TM_0501,PFU BlueCats Ishikawa Kahoku,13,SV.League Women,Pro,SV.League
+TM_0502,Kurobe AquaFairies,13,SV.League Women,Pro,SV.League
+TM_0503,Gunma Green Wings,13,SV.League Women,Pro,SV.League
+TM_0504,Aranmare Yamagata,13,SV.League Women,Pro,SV.League
+TM_0505,Suwon Hyundai E&C Hillstate,14,KOVO V-League Women,Pro,KOVO V-League
+TM_0506,Incheon Heungkuk Life Pink Spiders,14,KOVO V-League Women,Pro,KOVO V-League
+TM_0507,Daejeon JungKwanJang Red Sparks,14,KOVO V-League Women,Pro,KOVO V-League
+TM_0508,GS Caltex Seoul KIXX,14,KOVO V-League Women,Pro,KOVO V-League
+TM_0509,Hwaseong IBK Altos,14,KOVO V-League Women,Pro,KOVO V-League
+TM_0510,Gimcheon Korea Expressway Hi-Pass,14,KOVO V-League Women,Pro,KOVO V-League
+TM_0511,Gwangju AI Peppers,14,KOVO V-League Women,Pro,KOVO V-League
+TM_0512,Central Connecticut State University,1,NCAA,DI,Unknown
+TM_0513,Hartford,1,NCAA,DI,Unknown
+TM_0514,Texas A&M International University,1,NCAA,DI,Unknown
+TM_0515,Virginia Commonwealth University,1,NCAA,DI,Unknown
+TM_0516,High Point University,1,NCAA,DI,Unknown
+TM_0517,Tennessee at Chattanooga,1,NCAA,DI,Unknown
+TM_0518,Santa Clara University,1,NCAA,DI,Unknown
+TM_0519,Troy University,1,NCAA,DI,Unknown
+TM_0520,Northern Kentucky University,1,NCAA,DI,Unknown
+TM_0521,Louisiana State University,1,NCAA,DI,Unknown
+TM_0522,Samford University,1,NCAA,DI,Unknown
+TM_0523,Drake University,1,NCAA,DI,Unknown
+TM_0524,"California State University, Northridge",1,NCAA,DI,Unknown
+TM_0525,North Dakota State University,1,NCAA,DI,Unknown
+TM_0526,Jackson State University,1,NCAA,DI,Unknown
+TM_0527,Southeast Missouri State University,1,NCAA,DI,Unknown
+TM_0528,Sacred Heart University,1,NCAA,DI,Unknown
+TM_0529,Winthrop University,1,NCAA,DI,Unknown
+TM_0530,Temple University,1,NCAA,DI,Unknown
+TM_0531,Seton Hall University,1,NCAA,DI,Unknown
+TM_0532,Howard University,1,NCAA,DI,Unknown
+TM_0533,George Mason University,1,NCAA,DI,Unknown
+TM_0534,Tarleton State University,1,NCAA,DI,Unknown
+TM_0535,Fairleigh Dickinson University,1,NCAA,DI,Unknown
+TM_0536,Northwestern State University,1,NCAA,DI,Unknown
+TM_0537,Louisiana at Monroe,1,NCAA,DI,Unknown
+TM_0538,Stony Brook University,1,NCAA,DI,Unknown
+TM_0539,Quinnipiac University,1,NCAA,DI,Unknown
+TM_0540,Nicholls State University,1,NCAA,DI,Unknown
+TM_0541,Central Michigan University,1,NCAA,DI,Unknown
+TM_0542,Eastern Washington University,1,NCAA,DI,Unknown
+TM_0543,"Southern University, Baton Rouge",1,NCAA,DI,Unknown
+TM_0544,Georgia Institute Of Technology,1,NCAA,DI,Unknown
+TM_0545,Murray State University,1,NCAA,DI,Unknown
+TM_0546,Southern Utah University,1,NCAA,DI,Unknown
+TM_0547,San Jose State University,1,NCAA,DI,Unknown
+TM_0548,Weber State University,1,NCAA,DI,Unknown
+TM_0549,"California, Riverside",1,NCAA,DI,Unknown
+TM_0550,East Tennessee State University,1,NCAA,DI,Unknown
+TM_0551,Northwestern University,1,NCAA,DI,Unknown
+TM_0552,the Pacific,1,NCAA,DI,Unknown
+TM_0553,Northeastern University,1,NCAA,DI,Unknown
+TM_0554,Texas at El Paso,1,NCAA,DI,Unknown
+TM_0555,University at Albany,1,NCAA,DI,Unknown
+TM_0556,Kent State University,1,NCAA,DI,Unknown
+TM_0557,Robert Morris University,1,NCAA,DI,Unknown
+TM_0558,James Madison University,1,NCAA,DI,Unknown
+TM_0559,Western Kentucky University,1,NCAA,DI,Unknown
+TM_0560,Miami University (Ohio),1,NCAA,DI,Unknown
+TM_0561,Bradley University,1,NCAA,DI,Unknown
+TM_0562,Montana State University-Bozeman,1,NCAA,DI,Unknown
+TM_0563,North Carolina State University,1,NCAA,DI,Unknown
+TM_0564,Florida A&M University,1,NCAA,DI,Unknown
+TM_0565,Kansas State University,1,NCAA,DI,Unknown
+TM_0566,Sam Houston State University,1,NCAA,DI,Unknown
+TM_0567,Butler University,1,NCAA,DI,Unknown
+TM_0568,Eastern Illinois University,1,NCAA,DI,Unknown
+TM_0569,Texas A&M University,1,NCAA,DI,Unknown
+TM_0570,Hawaii,1,NCAA,DI,Unknown
+TM_0571,Liberty University,1,NCAA,DI,Unknown
+TM_0572,Elon University,1,NCAA,DI,Unknown
+TM_0573,Creighton University,1,NCAA,DI,Unknown
+TM_0574,Iowa State University,1,NCAA,DI,Unknown
+TM_0575,Wichita State University,1,NCAA,DI,Unknown
+TM_0576,Rice University,1,NCAA,DI,Unknown
+TM_0577,Lipscomb University,1,NCAA,DI,Unknown
+TM_0578,Stanford University,1,NCAA,DI,Unknown
+TM_0579,Ball State University,1,NCAA,DI,Unknown
+TM_0580,Canisius College,1,NCAA,DI,Unknown
+TM_0581,Northern Illinois University,1,NCAA,DI,Unknown
+TM_0582,New Jersey Institute of Technology,1,NCAA,DI,Unknown
+TM_0583,South Dakota State University,1,NCAA,DI,Unknown
+TM_0584,Xavier University,1,NCAA,DI,Unknown
+TM_0585,Alabama at Birmingham,1,NCAA,DI,Unknown
+TM_0586,Cleveland State University,1,NCAA,DI,Unknown
+TM_0587,"California State University, Fresno",1,NCAA,DI,Unknown
+TM_0588,Rutgers University,1,NCAA,DI,Unknown
+TM_0589,Marquette University,1,NCAA,DI,Unknown
+TM_0590,Texas at Arlington,1,NCAA,DI,Unknown
+TM_0591,"California, Davis",1,NCAA,DI,Unknown
+TM_0592,Syracuse University,1,NCAA,DI,Unknown
+TM_0593,Campbell University,1,NCAA,DI,Unknown
+TM_0594,North Carolina at Charlotte,1,NCAA,DI,Unknown
+TM_0595,Wofford College,1,NCAA,DI,Unknown
+TM_0596,Morgan State University,1,NCAA,DI,Unknown
+TM_0597,Valparaiso University,1,NCAA,DI,Unknown
+TM_0598,Delaware State University,1,NCAA,DI,Unknown
+TM_0599,Youngstown State University,1,NCAA,DI,Unknown
+TM_0600,"Colorado, Boulder",1,NCAA,DI,Unknown
+TM_0601,Denver,1,NCAA,DI,Unknown
+TM_0602,Western Michigan University,1,NCAA,DI,Unknown
+TM_0603,Texas State University,1,NCAA,DI,Unknown
+TM_0604,Houston Christian University,1,NCAA,DI,Unknown
+TM_0605,Alcorn State University,1,NCAA,DI,Unknown
+TM_0606,Georgia Southern University,1,NCAA,DI,Unknown
+TM_0607,Stetson University,1,NCAA,DI,Unknown
+TM_0608,Tennessee Technological University,1,NCAA,DI,Unknown
+TM_0609,Oral Roberts University,1,NCAA,DI,Unknown
+TM_0610,Missouri State University,1,NCAA,DI,Unknown
+TM_0611,Georgia State University,1,NCAA,DI,Unknown
+TM_0612,Marist College,1,NCAA,DI,Unknown
+TM_0613,Auburn University,1,NCAA,DI,Unknown
+TM_0614,Belmont University,1,NCAA,DI,Unknown
+TM_0615,"California State University, Sacramento",1,NCAA,DI,Unknown
+TM_0616,Utah State University,1,NCAA,DI,Unknown
+TM_0617,California Polytechnic State University,1,NCAA,DI,Unknown
+TM_0618,California Baptist University,1,NCAA,DI,Unknown
+TM_0619,St. John's University,1,NCAA,DI,Unknown
+TM_0620,Appalachian State University,1,NCAA,DI,Unknown
+TM_0621,Charleston Southern University,1,NCAA,DI,Unknown
+TM_0622,McNeese State University,1,NCAA,DI,Unknown
+TM_0623,North Carolina A&T State University,1,NCAA,DI,Unknown
+TM_0624,Coppin State University,1,NCAA,DI,Unknown
+TM_0625,Texas at San Antonio,1,NCAA,DI,Unknown
+TM_0626,Nebraska-Lincoln,1,NCAA,DI,Unknown
+TM_0627,Gonzaga University,1,NCAA,DI,Unknown
+TM_0628,Florida International University,1,NCAA,DI,Unknown
+TM_0629,Merrimack College,1,NCAA,DI,Unknown
+TM_0630,Saint Francis College Brooklyn,1,NCAA,DI,Unknown
+TM_0631,Middle Tennessee State University,1,NCAA,DI,Unknown
+TM_0632,Saint Peter's University,1,NCAA,DI,Unknown
+TM_0633,Northern Arizona University,1,NCAA,DI,Unknown
+TM_0634,Utah Tech University,1,NCAA,DI,Unknown
+TM_0635,Bethune-Cookman University,1,NCAA,DI,Unknown
+TM_0636,Florida Gulf Coast University,1,NCAA,DI,Unknown
+TM_0637,U.S. Naval Academy,1,NCAA,DI,Unknown
+TM_0638,Bucknell University,1,NCAA,DI,Unknown
+TM_0639,Bellarmine University,1,NCAA,DI,Unknown
+TM_0640,San Diego,1,NCAA,DI,Unknown
+TM_0641,Towson University,1,NCAA,DI,Unknown
+TM_0642,Norfolk State University,1,NCAA,DI,Unknown
+TM_0643,East Carolina University,1,NCAA,DI,Unknown
+TM_0644,Furman University,1,NCAA,DI,Unknown
+TM_0645,Idaho State University,1,NCAA,DI,Unknown
+TM_0646,Prairie View A&M University,1,NCAA,DI,Unknown
+TM_0647,Tulane University,1,NCAA,DI,Unknown
+TM_0648,Southeastern Louisiana University,1,NCAA,DI,Unknown
+TM_0649,"California State University, Fullerton",1,NCAA,DI,Unknown
+TM_0650,Abilene Christian University,1,NCAA,DI,Unknown
+TM_0651,Loyola University Chicago,1,NCAA,DI,Unknown
+TM_0652,Bowling Green State University,1,NCAA,DI,Unknown
+TM_0653,Purdue University,1,NCAA,DI,Unknown
+TM_0654,Boise State University,1,NCAA,DI,Unknown
+TM_0655,Saint Mary's College,1,NCAA,DI,Unknown
+TM_0656,Alabama State University,1,NCAA,DI,Unknown
+TM_0657,New Mexico State University,1,NCAA,DI,Unknown
+TM_0658,University at Buffalo,1,NCAA,DI,Unknown
+TM_0659,Illinois at Chicago,1,NCAA,DI,Unknown
+TM_0660,"Indiana University, Bloomington",1,NCAA,DI,Unknown
+TM_0661,Indiana State University,1,NCAA,DI,Unknown
+TM_0662,Chicago State University,1,NCAA,DI,Unknown
+TM_0663,Jacksonville State University,1,NCAA,DI,Unknown
+TM_0664,Siena College,1,NCAA,DI,Unknown
+TM_0665,George Washington University,1,NCAA,DI,Unknown
+TM_0666,Mercyhurst University,1,NCAA,DI,Unknown
+TM_0667,Grand Valley State University,1,NCAA,DI,Unknown
+TM_0668,Wake Forest University,1,NCAA,DI,Unknown
+TM_0669,North Carolina Central University,1,NCAA,DI,Unknown
+TM_0670,Western Carolina University,1,NCAA,DI,Unknown
+TM_0671,Kennesaw State University,1,NCAA,DI,Unknown
+TM_0672,Hofstra University,1,NCAA,DI,Unknown
+TM_0673,Niagara University,1,NCAA,DI,Unknown
+TM_0674,Bryant University,1,NCAA,DI,Unknown
+TM_0675,Villanova University,1,NCAA,DI,Unknown
+TM_0676,Colgate University,1,NCAA,DI,Unknown
+TM_0677,Duke University,1,NCAA,DI,Unknown
+TM_0678,Washington State University,1,NCAA,DI,Unknown
+TM_0679,Brigham Young University,1,NCAA,DI,Unknown
+TM_0680,Rider University,1,NCAA,DI,Unknown
+TM_0681,Florida Atlantic University,1,NCAA,DI,Unknown
+TM_0682,Alabama A&M University,1,NCAA,DI,Unknown
+TM_0683,Lehigh University,1,NCAA,DI,Unknown
+TM_0684,Southern Illinois University Edwardsville,1,NCAA,DI,Unknown
+TM_0685,Grambling State University,1,NCAA,DI,Unknown
+TM_0686,Mississippi State University,1,NCAA,DI,Unknown
+TM_0687,Texas Tech University,1,NCAA,DI,Unknown
+TM_0688,Illinois State University,1,NCAA,DI,Unknown
+TM_0689,Florida State University,1,NCAA,DI,Unknown
+TM_0690,Loyola University Maryland,1,NCAA,DI,Unknown
+TM_0691,Duquesne University,1,NCAA,DI,Unknown
+TM_0692,West Virginia University,1,NCAA,DI,Unknown
+TM_0693,Mercer University,1,NCAA,DI,Unknown
+TM_0694,Radford University,1,NCAA,DI,Unknown
+TM_0695,Tennessee at Martin,1,NCAA,DI,Unknown
+TM_0696,Eastern Kentucky University,1,NCAA,DI,Unknown
+TM_0697,Old Dominion University,1,NCAA,DI,Unknown
+TM_0698,Eastern Michigan University,1,NCAA,DI,Unknown
+TM_0699,Louisiana,1,NCAA,DI,Unknown
+TM_0700,Fairfield University,1,NCAA,DI,Unknown
+TM_0701,Jacksonville University,1,NCAA,DI,Unknown
+TM_0702,Georgetown University,1,NCAA,DI,Unknown
+TM_0703,American University,1,NCAA,DI,Unknown
+TM_0704,St. Thomas (Minnesota),1,NCAA,DI,Unknown
+TM_0705,Grand Canyon University,1,NCAA,DI,Unknown
+TM_0706,Binghamton University,1,NCAA,DI,Unknown
+TM_0707,Saint Louis University,1,NCAA,DI,Unknown
+TM_0708,Mississippi Valley State University,1,NCAA,DI,Unknown
+TM_0709,Arkansas State University,1,NCAA,DI,Unknown
+TM_0710,Baylor University,1,NCAA,DI,Unknown
+TM_0711,Stonehill College,1,NCAA,DI,Unknown
+TM_0712,Wright State University,1,NCAA,DI,Unknown
+TM_0713,Marshall University,1,NCAA,DI,Unknown
+TM_0714,Princeton University,1,NCAA,DI,Unknown
+TM_0715,New York University,1,NCAA,DI,Unknown
+TM_0716,U.S. Military Academy,1,NCAA,DI,Unknown
+TM_0717,"California, Berkeley",1,NCAA,DI,Unknown
+TM_0718,"California, San Diego",1,NCAA,DI,Unknown
+TM_0719,Morehead State University,1,NCAA,DI,Unknown
+TM_0720,Queens University of Charlotte,1,NCAA,DI,Unknown
+TM_0721,Coastal Carolina University,1,NCAA,DI,Unknown
+TM_0722,Davidson College,1,NCAA,DI,Unknown
+TM_0723,Louisiana Tech University,1,NCAA,DI,Unknown
+TM_0724,Austin Peay State University,1,NCAA,DI,Unknown
+TM_0725,Presbyterian College,1,NCAA,DI,Unknown
+TM_0726,Oregon State University,1,NCAA,DI,Unknown
+TM_0727,"California State University, Long Beach",1,NCAA,DI,Unknown
+TM_0728,Lindenwood University,1,NCAA,DI,Unknown
+TM_0729,Western Illinois University,1,NCAA,DI,Unknown
+TM_0730,Pepperdine University,1,NCAA,DI,Unknown
+TM_0731,Stephen F. Austin State University,1,NCAA,DI,Unknown
+TM_0732,DePaul University,1,NCAA,DI,Unknown
+TM_0733,Southern Methodist University,1,NCAA,DI,Unknown
+TM_0734,"California, Irvine",1,NCAA,DI,Unknown
+TM_0735,Loyola Marymount University,1,NCAA,DI,Unknown
+TM_0736,Providence College (RI),1,NCAA,DI,Unknown
+TM_0737,Texas A&M University-Corpus Christi,1,NCAA,DI,Unknown
+TM_0738,Arizona State University,1,NCAA,DI,Unknown
+TM_0739,"California State University, Bakersfield",1,NCAA,DI,Unknown
+TM_0740,the Holy Cross,1,NCAA,DI,Unknown
+TM_0741,Iona University,1,NCAA,DI,Unknown
+TM_0742,Francis Marion University,1,NCAA,DI,Unknown
+TM_0743,Saint Francis University,1,NCAA,DI,Unknown
+TM_0744,Gardner-Webb University,1,NCAA,DI,Unknown
+TM_0745,Clemson University,1,NCAA,DI,Unknown
+TM_0746,Michigan State University,1,NCAA,DI,Unknown
+TM_0747,Southern Illinois University at Carbondale,1,NCAA,DI,Unknown
+TM_0748,Queens College (New York),1,NCAA,DI,Unknown
+TM_0749,New Haven,1,NCAA,DI,Unknown
+TM_0750,Bridgeport,1,NCAA,DI,Unknown
+TM_0751,Pennsylvania State University,1,NCAA,DI,Unknown
+TM_0752,U.S. Air Force Academy,1,NCAA,DI,Unknown
+TM_0753,East Texas A&M University,1,NCAA,DI,Unknown
+TM_0754,Fordham University,1,NCAA,DI,Unknown
+TM_0755,Colorado State University,1,NCAA,DI,Unknown
+TM_0756,"California, Santa Barbara",1,NCAA,DI,Unknown
+TM_0757,San Diego State University,1,NCAA,DI,Unknown
+TM_0758,the Incarnate Word,1,NCAA,DI,Unknown
+TM_0759,Texas Southern University,1,NCAA,DI,Unknown
+TM_0760,"California, Los Angeles",1,NCAA,DI,Unknown
+TM_0761,Ohio University,1,NCAA,DI,Unknown
+TM_0762,Malone University,1,NCAA,DI,Unknown
+TM_0763,Erskine College,1,NCAA,DI,Unknown
+TM_0764,Young Harris College,1,NCAA,DI,Unknown
+TM_0765,Lamar University,1,NCAA,DI,Unknown
+TM_0766,Portland State University,1,NCAA,DI,Unknown
+TM_0767,Southern California,1,NCAA,DI,Unknown
+TM_0768,Illinois Urbana-Champaign,1,NCAA,DI,Unknown
+TM_0769,Texas Christian University,1,NCAA,DI,Unknown
+TM_0770,Wisconsin-Madison,1,NCAA,DI,Unknown
+TM_0771,Charleston (West Virginia),1,NCAA,DI,Unknown
+TM_0772,Ohio State University,1,NCAA,DI,Unknown
+TM_0773,Texas at Austin,1,NCAA,DI,Unknown
+TM_0774,Notre Dame College (Ohio),1,NCAA,DI,Unknown
+TM_0775,Molloy University,1,NCAA,DI,Unknown
+TM_0776,Tennessee State University,1,NCAA,DI,Unknown
+TM_0777,Arkansas Tech University,1,NCAA,DI,Unknown
+TM_0778,South Carolina State University,1,NCAA,DI,Unknown
+TM_0779,Lees-McRae College,1,NCAA,DI,Unknown
+TM_0780,Henderson State University,1,NCAA,DI,Unknown
+TM_0781,Hampton University,1,NCAA,DI,Unknown
+TM_0782,Yale University,1,NCAA,DI,Unknown
+TM_0783,Dartmouth College,1,NCAA,DI,Unknown
+TM_0784,Harvard University,1,NCAA,DI,Unknown
+TM_0785,Barton College,1,NCAA,DI,Unknown
+TM_0786,Lynn University,1,NCAA,DI,Unknown
+TM_0787,Lafayette College,1,NCAA,DI,Unknown
+TM_0788,Brown University,1,NCAA,DI,Unknown
+TM_0789,Columbia University,1,NCAA,DI,Unknown
+TM_0790,Cornell University,1,NCAA,DI,Unknown
+TM_0791,Pennsylvania,1,NCAA,DI,Unknown
+TM_0792,Bluefield State College,1,NCAA,DI,Unknown
+TM_0793,California University of Pennsylvania,1,NCAA,DI,Unknown
+TM_0794,Manhattan University,1,NCAA,DI,Unknown
+TM_0795,Palm Beach Atlantic University,1,NCAA,DI,Unknown
+TM_0796,St. Cloud State University,1,NCAA,DI,Unknown
+TM_0797,Monmouth College (Illinois),1,NCAA,DI,Unknown
+TM_0798,Anderson University (Indiana),1,NCAA,DI,Unknown
+TM_0799,Franklin College,1,NCAA,DI,Unknown
+TM_0800,Indiana University of Pennsylvania,1,NCAA,DI,Unknown
+TM_0801,Concord University,1,NCAA,DI,Unknown
+TM_0802,Clarion University of Pennsylvania,1,NCAA,DI,Unknown
+TM_0803,Franklin Pierce University,1,NCAA,DI,Unknown
+TM_0804,Daemen College,1,NCAA,DI,Unknown
+TM_0805,Emory University,1,NCAA,DI,Unknown
+TM_0806,Bowie State University DO NOT USE,1,NCAA,DI,Unknown
+TM_0807,Le Moyne College,1,NCAA,DI,Unknown
+TM_0808,D'Youville College,1,NCAA,DI,Unknown
+TM_0809,Rockford University,1,NCAA,DI,Unknown
+TM_0810,Georgia College,1,NCAA,DI,Unknown
+TM_0811,Augusta University,1,NCAA,DI,Unknown
+TM_0812,Quincy University,1,NCAA,DI,Unknown
+TM_0813,Wisconsin-River Falls,1,NCAA,DI,Unknown
+TM_0814,West Virginia Wesleyan College,1,NCAA,DI,Unknown
+TM_0815,East Stroudsburg University,1,NCAA,DI,Unknown
+TM_0816,Thomas Jefferson University,1,NCAA,DI,Unknown
+TM_0817,South Carolina Aiken,1,NCAA,DI,Unknown
+TM_0818,Wisconsin Lutheran College,1,NCAA,DI,Unknown
+TM_0819,Findlay,1,NCAA,DI,Unknown
+TM_0820,Holy Family University,1,NCAA,DI,Unknown
+TM_0821,Wilmington University (Delaware),1,NCAA,DI,Unknown
+TM_0822,Auburn University at Montgomery,1,NCAA,DI,Unknown
+TM_0823,West Florida,1,NCAA,DI,Unknown
+TM_0824,Augustana College (Illinois),1,NCAA,DI,Unknown
+TM_0825,Saint Anselm College,1,NCAA,DI,Unknown
+TM_0826,Valdosta State University,1,NCAA,DI,Unknown
+TM_0827,Seton Hill University,1,NCAA,DI,Unknown
+TM_0828,Saint Michael's College,1,NCAA,DI,Unknown
+TM_0829,Assumption University,1,NCAA,DI,Unknown
+TM_0830,Clark Atlanta University,1,NCAA,DI,Unknown
+TM_0831,Gannon University,1,NCAA,DI,Unknown
+TM_0832,Roberts Wesleyan Women's Volleyball,1,NCAA,DI,Unknown
+TM_0833,Saint Rose,1,NCAA,DI,Unknown
+TM_0834,Christian Brothers University,1,NCAA,DI,Unknown
+TM_0835,Union University,1,NCAA,DI,Unknown
+TM_0836,Southern New Hampshire University,1,NCAA,DI,Unknown
+TM_0837,Shorter University,1,NCAA,DI,Unknown
+TM_0838,Lee University,1,NCAA,DI,Unknown
+TM_0839,Slippery Rock University,1,NCAA,DI,Unknown
+TM_0840,American International College,1,NCAA,DI,Unknown
+TM_0841,Smith College,1,NCAA,DI,Unknown
+TM_0842,West Alabama,1,NCAA,DI,Unknown
+TM_0843,Adelphi University,1,NCAA,DI,Unknown
+TM_0844,Mississippi College,1,NCAA,DI,Unknown
+TM_0845,Pittsburgh-Johnstown,1,NCAA,DI,Unknown
+TM_0846,Southern Connecticut State University,1,NCAA,DI,Unknown
+TM_0847,Pace University,1,NCAA,DI,Unknown
+TM_0848,Eastern Connecticut State University,1,NCAA,DI,Unknown
+TM_0849,Post University,1,NCAA,DI,Unknown
+TM_0850,Rollins College,1,NCAA,DI,Unknown
+TM_0851,Dalhousie University,1,NCAA,DI,Unknown
+TM_0852,New Brunswick,1,NCAA,DI,Unknown
+TM_0853,Spring Hill College,1,NCAA,DI,Unknown
+TM_0854,Saint Leo University,1,NCAA,DI,Unknown
+TM_0855,Saint Mary's University (Canada),1,NCAA,DI,Unknown
+TM_0856,Georgian Court University,1,NCAA,DI,Unknown
+TM_0857,Edinboro University,1,NCAA,DI,Unknown
+TM_0858,Montevallo,1,NCAA,DI,Unknown
+TM_0859,Bentley University,1,NCAA,DI,Unknown
+TM_0860,Alabama in Huntsville,1,NCAA,DI,Unknown
+TM_0861,Acadia University,1,NCAA,DI,Unknown
+TM_0862,Rhodes College,1,NCAA,DI,Unknown
+TM_0863,Universite de Moncton,1,NCAA,DI,Unknown
+TM_0864,Memorial University of Newfoundland,1,NCAA,DI,Unknown
+TM_0865,Anderson University (South Carolina),1,NCAA,DI,Unknown
+TM_0866,"Alaska, Fairbanks",1,NCAA,DI,Unknown
+TM_0867,Hawaii at Hilo,1,NCAA,DI,Unknown
+TM_0868,"Alaska, Anchorage",1,NCAA,DI,Unknown
+TM_0869,Virginia's College at Wise,1,NCAA,DI,Unknown
+TM_0870,Northern Michigan University,1,NCAA,DI,Unknown
+TM_0871,"Minnesota, Crookston",1,NCAA,DI,Unknown
+TM_0872,Central Washington University,1,NCAA,DI,Unknown
+TM_0873,Metropolitan State University of Denver,1,NCAA,DI,Unknown
+TM_0874,Northwest Missouri State University,1,NCAA,DI,Unknown
+TM_0875,Kentucky Wesleyan College,1,NCAA,DI,Unknown
+TM_0876,Rockhurst University,1,NCAA,DI,Unknown
+TM_0877,Ferris State University,1,NCAA,DI,Unknown
+TM_0878,Minnesota Duluth,1,NCAA,DI,Unknown
+TM_0879,Newberry College,1,NCAA,DI,Unknown
+TM_0880,Ashland University,1,NCAA,DI,Unknown
+TM_0881,West Liberty University,1,NCAA,DI,Unknown
+TM_0882,Dominican University (Illinois),1,NCAA,DI,Unknown
+TM_0883,Carson-Newman University,1,NCAA,DI,Unknown
+TM_0884,Trevecca Nazarene University,1,NCAA,DI,Unknown
+TM_0885,Missouri-St. Louis,1,NCAA,DI,Unknown
+TM_0886,Bemidji State University,1,NCAA,DI,Unknown
+TM_0887,Saint Martin's University,1,NCAA,DI,Unknown
+TM_0888,Purdue University Northwest,1,NCAA,DI,Unknown
+TM_0889,Southern Wesleyan University,1,NCAA,DI,Unknown
+TM_0890,Wisconsin-Parkside,1,NCAA,DI,Unknown
+TM_0891,Lake Superior State University,1,NCAA,DI,Unknown
+TM_0892,Northwood University,1,NCAA,DI,Unknown
+TM_0893,Mount Olive,1,NCAA,DI,Unknown
+TM_0894,Converse University,1,NCAA,DI,Unknown
+TM_0895,Colorado State University-Pueblo,1,NCAA,DI,Unknown
+TM_0896,Tiffin University,1,NCAA,DI,Unknown
+TM_0897,"California State University, Los Angeles",1,NCAA,DI,Unknown
+TM_0898,Saint Mary's University of Minnesota,1,NCAA,DI,Unknown
+TM_0899,Marian University (Wisconsin),1,NCAA,DI,Unknown
+TM_0900,Texas A&M University-Kingsville,1,NCAA,DI,Unknown
+TM_0901,Shaw University,1,NCAA,DI,Unknown
+TM_0902,Sioux Falls,1,NCAA,DI,Unknown
+TM_0903,William Jewell College,1,NCAA,DI,Unknown
+TM_0904,Davis and Elkins College,1,NCAA,DI,Unknown
+TM_0905,Johnson C. Smith University,1,NCAA,DI,Unknown
+TM_0906,Elmhurst University,1,NCAA,DI,Unknown
+TM_0907,Wisconsin-Stout,1,NCAA,DI,Unknown
+TM_0908,Westminster University (Utah),1,NCAA,DI,Unknown
+TM_0909,Texas Woman's University,1,NCAA,DI,Unknown
+TM_0910,Oklahoma Christian University,1,NCAA,DI,Unknown
+TM_0911,Albany State University (Georgia),1,NCAA,DI,Unknown
+TM_0912,Lander University,1,NCAA,DI,Unknown
+TM_0913,Lenoir-Rhyne University,1,NCAA,DI,Unknown
+TM_0914,Millersville University,1,NCAA,DI,Unknown
+TM_0915,Michigan Technological University,1,NCAA,DI,Unknown
+TM_0916,"California State Polytechnic University, Pomona",1,NCAA,DI,Unknown
+TM_0917,West Virginia State University,1,NCAA,DI,Unknown
+TM_0918,Western Washington University,1,NCAA,DI,Unknown
+TM_0919,Wayne State University (Michigan),1,NCAA,DI,Unknown
+TM_0920,Walsh University,1,NCAA,DI,Unknown
+TM_0921,Belmont Abbey College,1,NCAA,DI,Unknown
+TM_0922,Ouachita Baptist University,1,NCAA,DI,Unknown
+TM_0923,Frostburg State University,1,NCAA,DI,Unknown
+TM_0924,"California State University, San Bernardino",1,NCAA,DI,Unknown
+TM_0925,Sonoma State University,1,NCAA,DI,Unknown
+TM_0926,Arkansas at Monticello,1,NCAA,DI,Unknown
+TM_0927,Tusculum University,1,NCAA,DI,Unknown
+TM_0928,Wesleyan University Connecticut,1,NCAA,DI,Unknown
+TM_0929,Texas of the Permian Basin,1,NCAA,DI,Unknown
+TM_0930,Harding University,1,NCAA,DI,Unknown
+TM_0931,Midwestern State University,1,NCAA,DI,Unknown
+TM_0932,Lake Erie College,1,NCAA,DI,Unknown
+TM_0933,Embry-Riddle Aeronautical University,1,NCAA,DI,Unknown
+TM_0934,Flagler College,1,NCAA,DI,Unknown
+TM_0935,Florida Institute of Technology,1,NCAA,DI,Unknown
+TM_0936,Emory and Henry College,1,NCAA,DI,Unknown
+TM_0937,Saint Augustine's University,1,NCAA,DI,Unknown
+TM_0938,West Chester University,1,NCAA,DI,Unknown
+TM_0939,Lewis University,1,NCAA,DI,Unknown
+TM_0940,North Greenville University,1,NCAA,DI,Unknown
+TM_0941,Minnesota State University Moorhead,1,NCAA,DI,Unknown
+TM_0942,Truman State University,1,NCAA,DI,Unknown
+TM_0943,St. Mary's University (Texas),1,NCAA,DI,Unknown
+TM_0944,Tampa,1,NCAA,DI,Unknown
+TM_0945,West Texas A&M University,1,NCAA,DI,Unknown
+TM_0946,Angelo State University,1,NCAA,DI,Unknown
+TM_0947,Southwestern Oklahoma State University,1,NCAA,DI,Unknown
+TM_0948,the Southwest,1,NCAA,DI,Unknown
+TM_0949,Oklahoma Baptist University,1,NCAA,DI,Unknown
+TM_0950,Missouri Southern State University,1,NCAA,DI,Unknown
+TM_0951,Menlo College,1,NCAA,DI,Unknown
+TM_0952,Ottawa University of Arizona,1,NCAA,DI,Unknown
+TM_0953,Chadron State College,1,NCAA,DI,Unknown
+TM_0954,North Central College,1,NCAA,DI,Unknown
+TM_0955,Barry University,1,NCAA,DI,Unknown
+TM_0956,Neumann University,1,NCAA,DI,Unknown
+TM_0957,Vassar College,1,NCAA,DI,Unknown
+TM_0958,Felician University,1,NCAA,DI,Unknown
+TM_0959,Winona State University,1,NCAA,DI,Unknown
+TM_0960,Eastern New Mexico University,1,NCAA,DI,Unknown
+TM_0961,Fairmont State University,1,NCAA,DI,Unknown
+TM_0962,East Central University,1,NCAA,DI,Unknown
+TM_0963,Jessup University,1,NCAA,DI,Unknown
+TM_0964,Central Missouri,1,NCAA,DI,Unknown
+TM_0965,Virginia State University,1,NCAA,DI,Unknown
+TM_0966,"Wisconsin, La Crosse",1,NCAA,DI,Unknown
+TM_0967,Trinity College (Connecticut),1,NCAA,DI,Unknown
+TM_0968,Notre Dame of Maryland University,1,NCAA,DI,Unknown
+TM_0969,Mary,1,NCAA,DI,Unknown
+TM_0970,Northern State University,1,NCAA,DI,Unknown
+TM_0971,Miles College,1,NCAA,DI,Unknown
+TM_0972,Colorado Christian University,1,NCAA,DI,Unknown
+TM_0973,Maryville University of Saint Louis,1,NCAA,DI,Unknown
+TM_0974,Southern Arkansas University,1,NCAA,DI,Unknown
+TM_0975,Coe College,1,NCAA,DI,Unknown
+TM_0976,St. Mary's University of Minnesota,1,NCAA,DI,Unknown
+TM_0977,Wheeling University,1,NCAA,DI,Unknown
+TM_0978,Limestone University,1,NCAA,DI,Unknown
+TM_0979,New Mexico Highlands University,1,NCAA,DI,Unknown
+TM_0980,Minot State University,1,NCAA,DI,Unknown
+TM_0981,Bloomsburg University of Pennsylvania,1,NCAA,DI,Unknown
+TM_0982,McKendree University,1,NCAA,DI,Unknown
+TM_0983,Kutztown University,1,NCAA,DI,Unknown
+TM_0984,"Minnesota, Morris",1,NCAA,DI,Unknown
+TM_0985,"Arkansas, Fort Smith",1,NCAA,DI,Unknown
+TM_0986,Shippensburg University,1,NCAA,DI,Unknown
+TM_0987,Illinois at Springfield,1,NCAA,DI,Unknown
+TM_0988,Hawaii Pacific University,1,NCAA,DI,Unknown
+TM_0989,Missouri Western State University,1,NCAA,DI,Unknown
+TM_0990,Adams State University,1,NCAA,DI,Unknown
+TM_0991,Newman University,1,NCAA,DI,Unknown
+TM_0992,Lock Haven University of Pennsylvania,1,NCAA,DI,Unknown
+TM_0993,Lubbock Christian University,1,NCAA,DI,Unknown
+TM_0994,Black Hills State University,1,NCAA,DI,Unknown
+TM_0995,Concordia University Irvine,1,NCAA,DI,Unknown
+TM_0996,Dallas Baptist University,1,NCAA,DI,Unknown
+TM_0997,South Dakota School of Mines & Technology,1,NCAA,DI,Unknown
+TM_0998,Coker University,1,NCAA,DI,Unknown
+TM_0999,Texas at Tyler,1,NCAA,DI,Unknown
+TM_1000,Colorado Mesa University,1,NCAA,DI,Unknown
+TM_1001,Endicott College,1,NCAA,DI,Unknown
+TM_1002,Western New Mexico University,1,NCAA,DI,Unknown
+TM_1003,Point Loma Nazarene University,1,NCAA,DI,Unknown
+TM_1004,Azusa Pacific University,1,NCAA,DI,Unknown
+TM_1005,North Carolina at Pembroke,1,NCAA,DI,Unknown
+TM_1006,Dillard University,1,NCAA,DI,Unknown
+TM_1007,Augustana University (SD),1,NCAA,DI,Unknown
+TM_1008,St. Edward's University,1,NCAA,DI,Unknown
+TM_1009,"Colorado, Colorado Springs",1,NCAA,DI,Unknown
+TM_1010,Shepherd University,1,NCAA,DI,Unknown
+TM_1011,Wayne State College Nebraska,1,NCAA,DI,Unknown
+TM_1012,Emporia State University,1,NCAA,DI,Unknown
+TM_1013,Washburn University of Topeka,1,NCAA,DI,Unknown
+TM_1014,Regis University (Colorado),1,NCAA,DI,Unknown
+TM_1015,Colorado School of Mines,1,NCAA,DI,Unknown
+TM_1016,Saginaw Valley State University,1,NCAA,DI,Unknown
+TM_1017,Vanguard University,1,NCAA,DI,Unknown
+TM_1018,Wingate University,1,NCAA,DI,Unknown
+TM_1019,Drury University,1,NCAA,DI,Unknown
+TM_1020,Allen University,1,NCAA,DI,Unknown
+TM_1021,Fresno Pacific University,1,NCAA,DI,Unknown
+TM_1022,Southeastern Oklahoma State University,1,NCAA,DI,Unknown
+TM_1023,Fort Hays State University,1,NCAA,DI,Unknown
+TM_1024,Indianapolis,1,NCAA,DI,Unknown
+TM_1025,Dominican University of California,1,NCAA,DI,Unknown
+TM_1026,Nebraska at Kearney,1,NCAA,DI,Unknown
+TM_1027,Wells College,1,NCAA,DI,Unknown
+TM_1028,"Pittsburgh, Greensburg",1,NCAA,DI,Unknown
+TM_1029,North Park University,1,NCAA,DI,Unknown
+TM_1030,Saint Mary's College (Indiana),1,NCAA,DI,Unknown
+TM_1031,Southwest Minnesota State University,1,NCAA,DI,Unknown
+TM_1032,Academy of Art University,1,NCAA,DI,Unknown
+TM_1033,Lincoln Memorial University,1,NCAA,DI,Unknown
+TM_1034,Southern Nazarene University,1,NCAA,DI,Unknown
+TM_1035,Gordon College,1,NCAA,DI,Unknown
+TM_1036,Central Oklahoma,1,NCAA,DI,Unknown
+TM_1037,Davenport University,1,NCAA,DI,Unknown
+TM_1038,Pittsburg State University,1,NCAA,DI,Unknown
+TM_1039,Emmanuel University (GA),1,NCAA,DI,Unknown
+TM_1040,New England,1,NCAA,DI,Unknown
+TM_1041,Nichols College,1,NCAA,DI,Unknown
+TM_1042,Lane College,1,NCAA,DI,Unknown
+TM_1043,"Minnesota State University, Mankato",1,NCAA,DI,Unknown
+TM_1044,Northwestern Oklahoma State University,1,NCAA,DI,Unknown
+TM_1045,Missouri University of Science and Technology,1,NCAA,DI,Unknown
+TM_1046,"Concordia University, St. Paul",1,NCAA,DI,Unknown
+TM_1047,Cameron University,1,NCAA,DI,Unknown
+TM_1048,Amherst College,1,NCAA,DI,Unknown
+TM_1049,Westmont College,1,NCAA,DI,Unknown
+TM_1050,Biola University,1,NCAA,DI,Unknown
+TM_1051,Eckerd College,1,NCAA,DI,Unknown
+TM_1052,Chowan University,1,NCAA,DI,Unknown
+TM_1053,Middle Georgia State University,1,NCAA,DI,Unknown
+TM_1054,Suffolk University,1,NCAA,DI,Unknown
+TM_1055,Salem University,1,NCAA,DI,Unknown
+TM_1056,Upper Iowa University,1,NCAA,DI,Unknown
+TM_1057,Mars Hill University,1,NCAA,DI,Unknown
+TM_1058,Wentworth Institute of Technology,1,NCAA,DI,Unknown
+TM_1059,Western Colorado University,1,NCAA,DI,Unknown
+TM_1060,Roger Williams University,1,NCAA,DI,Unknown
+TM_1061,Fort Lewis College,1,NCAA,DI,Unknown
+TM_1062,Catawba College,1,NCAA,DI,Unknown
+TM_1063,Southwest Baptist University,1,NCAA,DI,Unknown
+TM_1064,King University,1,NCAA,DI,Unknown
+TM_1065,Chaminade University of Honolulu,1,NCAA,DI,Unknown
+TM_1066,Missouri S&T,1,NCAA,DI,Unknown
+TM_1067,Mercy University,1,NCAA,DI,Unknown
+TM_1068,Bluffton University,1,NCAA,DI,Unknown
+TM_1069,Anna Maria College,1,NCAA,DI,Unknown
+TM_1070,Jarvis Christian College,1,NCAA,DI,Unknown
+TM_1071,Carroll College,1,NCAA,DI,Unknown
+TM_1072,Hillsdale College,1,NCAA,DI,Unknown
+TM_1073,Western Connecticut State University,1,NCAA,DI,Unknown
+TM_1074,U.S. Merchant Marine Academy,1,NCAA,DI,Unknown
+TM_1075,Wheaton College (Illinois),1,NCAA,DI,Unknown
+TM_1076,Albertus Magnus College,1,NCAA,DI,Unknown
+TM_1077,Clarke University (Women's),1,NCAA,DI,Unknown
+TM_1078,Milwaukee School of Engineering,1,NCAA,DI,Unknown
+TM_1079,Fitchburg State University,1,NCAA,DI,Unknown
+TM_1080,Clark University,1,NCAA,DI,Unknown
+TM_1081,Tennessee Southern,1,NCAA,DI,Unknown
+TM_1082,Huston-Tillotson University,1,NCAA,DI,Unknown
+TM_1083,Massachusetts Maritime Academy,1,NCAA,DI,Unknown
+TM_1084,Bloomfield College,1,NCAA,DI,Unknown
+TM_1085,Dominican University NY,1,NCAA,DI,Unknown
+TM_1086,U.S. Coast Guard Academy,1,NCAA,DI,Unknown
+TM_1087,Rose-Hulman Institute of Technology,1,NCAA,DI,Unknown
+TM_1088,Mount Holyoke College,1,NCAA,DI,Unknown
+TM_1089,Southern University at New Orleans,1,NCAA,DI,Unknown
+TM_1090,Western New England University,1,NCAA,DI,Unknown
+TM_1091,Ventura College,1,NCAA,DI,Unknown
+TM_1092,Vanderbilt University (Women's),1,NCAA,DI,Unknown
+TM_1093,Benedictine University (Illinois),1,NCAA,DI,Unknown
+TM_1094,Salve Regina University,1,NCAA,DI,Unknown
+TM_1095,Amarillo College,1,NCAA,DI,Unknown
+TM_1096,St. Norbert College,1,NCAA,DI,Unknown
+TM_1097,Millikin University,1,NCAA,DI,Unknown
+TM_1098,Mount Saint Mary College (New York),1,NCAA,DI,Unknown
+TM_1099,Paul Quinn College,1,NCAA,DI,Unknown
+TM_1100,Alberta Augustana (Women's),1,NCAA,DI,Unknown
+TM_1101,St. Thomas University,1,NCAA,DI,Unknown
+TM_1102,Trent University,1,NCAA,DI,Unknown
+TM_1103,Johnson & Wales University (RI),1,NCAA,DI,Unknown
+TM_1104,Guelph,1,NCAA,DI,Unknown
+TM_1105,Curry College,1,NCAA,DI,Unknown
+TM_1106,Claflin University,1,NCAA,DI,Unknown
+TM_1107,Hamilton College,1,NCAA,DI,Unknown
+TM_1108,Wheaton College (MA),1,NCAA,DI,Unknown
+TM_1109,"Wisconsin, Platteville",1,NCAA,DI,Unknown
+TM_1110,Team Collier,2,MLV,Pro,Unknown
+TM_1111,Team Shondell,2,MLV,Pro,Unknown
+TM_1112,A&M-Corpus Christi Islanders,1,NCAA,DI,Unknown
+TM_1113,Abilene Christian Wildcats,1,NCAA,DI,Unknown
+TM_1114,Air Force Falcons,1,NCAA,DI,Unknown
+TM_1115,Akron Zips,1,NCAA,DI,Unknown
+TM_1116,Alabama Crimson Tide,1,NCAA,DI,Unknown
+TM_1117,Alabama A&M Bulldogs,1,NCAA,DI,Unknown
+TM_1118,Alabama St. Lady Hornets,1,NCAA,DI,Unknown
+TM_1119,UAlbany Great Danes,1,NCAA,DI,Unknown
+TM_1120,Alcorn Lady Braves,1,NCAA,DI,Unknown
+TM_1121,American Eagles,1,NCAA,DI,Unknown
+TM_1122,App State Mountaineers,1,NCAA,DI,Unknown
+TM_1123,Arizona Wildcats,1,NCAA,DI,Unknown
+TM_1124,Arizona St. Sun Devils,1,NCAA,DI,Unknown
+TM_1125,Ark.-Pine Bluff Lady Lions,1,NCAA,DI,Unknown
+TM_1126,Arkansas Razorbacks,1,NCAA,DI,Unknown
+TM_1127,Arkansas St. Red Wolves,1,NCAA,DI,Unknown
+TM_1128,Army West Point Black Knights,1,NCAA,DI,Unknown
+TM_1129,Auburn Tigers,1,NCAA,DI,Unknown
+TM_1130,Austin Peay Governors,1,NCAA,DI,Unknown
+TM_1131,Ball St. Cardinals,1,NCAA,DI,Unknown
+TM_1132,Baylor Lady Bears,1,NCAA,DI,Unknown
+TM_1133,Belmont Bruins,1,NCAA,DI,Unknown
+TM_1134,Bethune-Cookman Wildcats,1,NCAA,DI,Unknown
+TM_1135,Binghamton Bearcats,1,NCAA,DI,Unknown
+TM_1136,Boise St. Broncos,1,NCAA,DI,Unknown
+TM_1137,Boston College Eagles,1,NCAA,DI,Unknown
+TM_1138,Bowling Green Falcons,1,NCAA,DI,Unknown
+TM_1139,Bradley Braves,1,NCAA,DI,Unknown
+TM_1140,Brown Bears,1,NCAA,DI,Unknown
+TM_1141,Bryant Bulldogs,1,NCAA,DI,Unknown
+TM_1142,Bucknell Bison,1,NCAA,DI,Unknown
+TM_1143,Buffalo Bulls,1,NCAA,DI,Unknown
+TM_1144,Butler Bulldogs,1,NCAA,DI,Unknown
+TM_1145,BYU Cougars,1,NCAA,DI,Unknown
+TM_1146,Cal Poly Mustangs,1,NCAA,DI,Unknown
+TM_1147,Cal St. Fullerton Titans,1,NCAA,DI,Unknown
+TM_1148,California Golden Bears,1,NCAA,DI,Unknown
+TM_1149,California Baptist Lancers,1,NCAA,DI,Unknown
+TM_1150,Campbell Camels,1,NCAA,DI,Unknown
+TM_1151,Canisius Golden Griffins,1,NCAA,DI,Unknown
+TM_1152,Central Ark.  Sugar Bears,1,NCAA,DI,Unknown
+TM_1153,Central Conn. St. Blue Devils,1,NCAA,DI,Unknown
+TM_1154,Central Mich. Chippewas,1,NCAA,DI,Unknown
+TM_1155,Charleston So. Buccaneers,1,NCAA,DI,Unknown
+TM_1156,Charlotte 49ers,1,NCAA,DI,Unknown
+TM_1157,Chattanooga Mocs,1,NCAA,DI,Unknown
+TM_1158,Chicago St. Cougars,1,NCAA,DI,Unknown
+TM_1159,Cincinnati Bearcats,1,NCAA,DI,Unknown
+TM_1160,Clemson Tigers,1,NCAA,DI,Unknown
+TM_1161,Cleveland St. Vikings,1,NCAA,DI,Unknown
+TM_1162,Coastal Carolina Chanticleers,1,NCAA,DI,Unknown
+TM_1163,Col. of Charleston Cougars,1,NCAA,DI,Unknown
+TM_1164,Colgate Raiders,1,NCAA,DI,Unknown
+TM_1165,Colorado Buffaloes,1,NCAA,DI,Unknown
+TM_1166,Colorado St. Rams,1,NCAA,DI,Unknown
+TM_1167,Columbia Lions,1,NCAA,DI,Unknown
+TM_1168,Coppin St. Eagles,1,NCAA,DI,Unknown
+TM_1169,Cornell Big Red,1,NCAA,DI,Unknown
+TM_1170,Creighton Bluejays,1,NCAA,DI,Unknown
+TM_1171,CSU Bakersfield Roadrunners,1,NCAA,DI,Unknown
+TM_1172,CSUN Matadors,1,NCAA,DI,Unknown
+TM_1173,Dartmouth Big Green,1,NCAA,DI,Unknown
+TM_1174,Davidson Wildcats,1,NCAA,DI,Unknown
+TM_1175,Dayton Flyers,1,NCAA,DI,Unknown
+TM_1176,Delaware Blue Hens,1,NCAA,DI,Unknown
+TM_1177,Delaware St. Hornets,1,NCAA,DI,Unknown
+TM_1178,Denver Pioneers,1,NCAA,DI,Unknown
+TM_1179,DePaul Blue Demons,1,NCAA,DI,Unknown
+TM_1180,Drake Bulldogs,1,NCAA,DI,Unknown
+TM_1181,Duke Blue Devils,1,NCAA,DI,Unknown
+TM_1182,Duquesne Dukes,1,NCAA,DI,Unknown
+TM_1183,East Carolina Pirates,1,NCAA,DI,Unknown
+TM_1184,Eastern Ill. Panthers,1,NCAA,DI,Unknown
+TM_1185,Eastern Ky. Colonels,1,NCAA,DI,Unknown
+TM_1186,Eastern Mich. Eagles,1,NCAA,DI,Unknown
+TM_1187,Eastern Wash. Eagles,1,NCAA,DI,Unknown
+TM_1188,Elon Phoenix,1,NCAA,DI,Unknown
+TM_1189,ETSU Buccaneers (Bucs),1,NCAA,DI,Unknown
+TM_1190,Evansville Purple Aces,1,NCAA,DI,Unknown
+TM_1191,Fairfield Stags,1,NCAA,DI,Unknown
+TM_1192,Fairleigh Dickinson Knights,1,NCAA,DI,Unknown
+TM_1193,FGCU Eagles,1,NCAA,DI,Unknown
+TM_1194,FIU Panthers,1,NCAA,DI,Unknown
+TM_1195,Fla. Atlantic Owls,1,NCAA,DI,Unknown
+TM_1196,Florida Gators,1,NCAA,DI,Unknown
+TM_1197,Florida A&M Lady Rattlers,1,NCAA,DI,Unknown
+TM_1198,Florida St. Seminoles,1,NCAA,DI,Unknown
+TM_1199,Fordham Rams,1,NCAA,DI,Unknown
+TM_1200,Fresno St. Bulldogs,1,NCAA,DI,Unknown
+TM_1201,Furman Paladins,1,NCAA,DI,Unknown
+TM_1202,Ga. Southern Eagles,1,NCAA,DI,Unknown
+TM_1203,Gardner-Webb Runnin' Bulldogs,1,NCAA,DI,Unknown
+TM_1204,George Mason Patriots,1,NCAA,DI,Unknown
+TM_1205,George Washington Colonials,1,NCAA,DI,Unknown
+TM_1206,Georgetown Hoyas,1,NCAA,DI,Unknown
+TM_1207,Georgia Bulldogs,1,NCAA,DI,Unknown
+TM_1208,Georgia St. Panthers,1,NCAA,DI,Unknown
+TM_1209,Georgia Tech Yellow Jackets,1,NCAA,DI,Unknown
+TM_1210,Gonzaga Bulldogs,1,NCAA,DI,Unknown
+TM_1211,Grambling Lady Tigers,1,NCAA,DI,Unknown
+TM_1212,Grand Canyon Lopes,1,NCAA,DI,Unknown
+TM_1213,Green Bay Phoenix,1,NCAA,DI,Unknown
+TM_1214,Hampton Lady Pirates,1,NCAA,DI,Unknown
+TM_1215,Hartford Hawks,1,NCAA,DI,Unknown
+TM_1216,Harvard Crimson,1,NCAA,DI,Unknown
+TM_1217,Hawaii Rainbow Wahine,1,NCAA,DI,Unknown
+TM_1218,High Point Panthers,1,NCAA,DI,Unknown
+TM_1219,Hofstra Pride,1,NCAA,DI,Unknown
+TM_1220,Holy Cross Crusaders,1,NCAA,DI,Unknown
+TM_1221,Houston Cougars,1,NCAA,DI,Unknown
+TM_1222,Houston Baptist Huskies,1,NCAA,DI,Unknown
+TM_1223,Howard Bison,1,NCAA,DI,Unknown
+TM_1224,Idaho Vandals,1,NCAA,DI,Unknown
+TM_1225,Idaho St. Bengals,1,NCAA,DI,Unknown
+TM_1226,Illinois Fighting Illini,1,NCAA,DI,Unknown
+TM_1227,Illinois St. Redbirds,1,NCAA,DI,Unknown
+TM_1228,Indiana Hoosiers,1,NCAA,DI,Unknown
+TM_1229,Indiana St. Sycamores,1,NCAA,DI,Unknown
+TM_1230,Iona Gaels,1,NCAA,DI,Unknown
+TM_1231,Iowa Hawkeyes,1,NCAA,DI,Unknown
+TM_1232,Iowa St. Cyclones,1,NCAA,DI,Unknown
+TM_1233,IUPUI Jaguars,1,NCAA,DI,Unknown
+TM_1234,Jackson St. Lady Tigers,1,NCAA,DI,Unknown
+TM_1235,Jacksonville Dolphins,1,NCAA,DI,Unknown
+TM_1236,Jacksonville St. Gamecocks,1,NCAA,DI,Unknown
+TM_1237,James Madison Dukes,1,NCAA,DI,Unknown
+TM_1238,Kansas Jayhawks,1,NCAA,DI,Unknown
+TM_1239,Kansas City Kangaroos,1,NCAA,DI,Unknown
+TM_1240,Kansas St. Wildcats,1,NCAA,DI,Unknown
+TM_1241,Kennesaw St. Owls,1,NCAA,DI,Unknown
+TM_1242,Kent St. Golden Flashes,1,NCAA,DI,Unknown
+TM_1243,Kentucky Wildcats,1,NCAA,DI,Unknown
+TM_1244,La Salle Explorers,1,NCAA,DI,Unknown
+TM_1245,Lafayette Leopards,1,NCAA,DI,Unknown
+TM_1246,Lamar University Cardinals,1,NCAA,DI,Unknown
+TM_1247,Lehigh Mountain Hawks,1,NCAA,DI,Unknown
+TM_1248,Liberty Lady Flames,1,NCAA,DI,Unknown
+TM_1249,Lipscomb Bisons,1,NCAA,DI,Unknown
+TM_1250,Little Rock Trojans,1,NCAA,DI,Unknown
+TM_1251,LIU Sharks,1,NCAA,DI,Unknown
+TM_1252,LMU (CA) Lions,1,NCAA,DI,Unknown
+TM_1253,Long Beach St. Beach,1,NCAA,DI,Unknown
+TM_1254,Louisiana Ragin' Cajuns,1,NCAA,DI,Unknown
+TM_1255,Louisiana Tech Lady Techsters,1,NCAA,DI,Unknown
+TM_1256,Louisville Cardinals,1,NCAA,DI,Unknown
+TM_1257,Loyola Chicago Ramblers,1,NCAA,DI,Unknown
+TM_1258,Loyola Maryland Greyhounds,1,NCAA,DI,Unknown
+TM_1259,LSU Tigers,1,NCAA,DI,Unknown
+TM_1260,Manhattan Jaspers,1,NCAA,DI,Unknown
+TM_1261,Marist Red Foxes,1,NCAA,DI,Unknown
+TM_1262,Marquette Golden Eagles,1,NCAA,DI,Unknown
+TM_1263,Marshall Thundering Herd,1,NCAA,DI,Unknown
+TM_1264,"Maryland Terrapins, Terps",1,NCAA,DI,Unknown
+TM_1265,McNeese Cowgirls,1,NCAA,DI,Unknown
+TM_1266,Memphis Tigers,1,NCAA,DI,Unknown
+TM_1267,Mercer Bears,1,NCAA,DI,Unknown
+TM_1268,Miami (FL) Hurricanes,1,NCAA,DI,Unknown
+TM_1269,Miami (OH) RedHawks,1,NCAA,DI,Unknown
+TM_1270,Michigan Wolverines,1,NCAA,DI,Unknown
+TM_1271,Michigan St. Spartans,1,NCAA,DI,Unknown
+TM_1272,Middle Tenn. Blue Raiders,1,NCAA,DI,Unknown
+TM_1273,Milwaukee Panthers,1,NCAA,DI,Unknown
+TM_1274,Minnesota Golden Gophers,1,NCAA,DI,Unknown
+TM_1275,Mississippi St. Bulldogs,1,NCAA,DI,Unknown
+TM_1276,Mississippi Val. Devilettes,1,NCAA,DI,Unknown
+TM_1277,Missouri Tigers,1,NCAA,DI,Unknown
+TM_1278,Missouri St. Bears,1,NCAA,DI,Unknown
+TM_1279,Montana Grizzlies,1,NCAA,DI,Unknown
+TM_1280,Montana St. Bobcats,1,NCAA,DI,Unknown
+TM_1281,Morehead St. Eagles,1,NCAA,DI,Unknown
+TM_1282,Morgan St. Lady Bears,1,NCAA,DI,Unknown
+TM_1283,Murray St. Racers,1,NCAA,DI,Unknown
+TM_1284,N.C. A&T Aggies,1,NCAA,DI,Unknown
+TM_1285,N.C. Central Eagles,1,NCAA,DI,Unknown
+TM_1286,Navy Midshipmen,1,NCAA,DI,Unknown
+TM_1287,NC State Wolfpack,1,NCAA,DI,Unknown
+TM_1288,Nebraska Cornhuskers,1,NCAA,DI,Unknown
+TM_1289,Nevada Wolf Pack,1,NCAA,DI,Unknown
+TM_1290,New Hampshire Wildcats,1,NCAA,DI,Unknown
+TM_1291,New Mexico Lobos,1,NCAA,DI,Unknown
+TM_1292,New Mexico St. Aggies,1,NCAA,DI,Unknown
+TM_1293,New Orleans Privateers,1,NCAA,DI,Unknown
+TM_1294,Niagara Purple Eagles,1,NCAA,DI,Unknown
+TM_1295,Nicholls Colonels,1,NCAA,DI,Unknown
+TM_1296,NJIT Highlanders,1,NCAA,DI,Unknown
+TM_1297,Norfolk St. Spartans,1,NCAA,DI,Unknown
+TM_1298,North Ala. Lions,1,NCAA,DI,Unknown
+TM_1299,North Carolina Tar Heels,1,NCAA,DI,Unknown
+TM_1300,North Dakota Fighting Hawks,1,NCAA,DI,Unknown
+TM_1301,North Dakota St. Bison,1,NCAA,DI,Unknown
+TM_1302,North Florida Ospreys,1,NCAA,DI,Unknown
+TM_1303,North Texas Mean Green,1,NCAA,DI,Unknown
+TM_1304,Northeastern Huskies,1,NCAA,DI,Unknown
+TM_1305,Northern Ariz. Lumberjacks,1,NCAA,DI,Unknown
+TM_1306,Northern Colo. Bears,1,NCAA,DI,Unknown
+TM_1307,NIU Huskies,1,NCAA,DI,Unknown
+TM_1308,Northern Ky. Norse,1,NCAA,DI,Unknown
+TM_1309,Northwestern Wildcats,1,NCAA,DI,Unknown
+TM_1310,Northwestern St. Lady Demons,1,NCAA,DI,Unknown
+TM_1311,Notre Dame Fighting Irish,1,NCAA,DI,Unknown
+TM_1312,Oakland Golden Grizzlies,1,NCAA,DI,Unknown
+TM_1313,Ohio Bobcats,1,NCAA,DI,Unknown
+TM_1314,Ohio St. Buckeyes,1,NCAA,DI,Unknown
+TM_1315,Oklahoma Sooners,1,NCAA,DI,Unknown
+TM_1316,Ole Miss Rebels,1,NCAA,DI,Unknown
+TM_1317,Omaha Mavericks,1,NCAA,DI,Unknown
+TM_1318,Oral Roberts Golden Eagles,1,NCAA,DI,Unknown
+TM_1319,Oregon Ducks,1,NCAA,DI,Unknown
+TM_1320,Oregon St. Beavers,1,NCAA,DI,Unknown
+TM_1321,Pacific Tigers,1,NCAA,DI,Unknown
+TM_1322,Penn Quakers,1,NCAA,DI,Unknown
+TM_1323,Penn St. Nittany Lions,1,NCAA,DI,Unknown
+TM_1324,Pepperdine Waves,1,NCAA,DI,Unknown
+TM_1325,Pittsburgh Panthers,1,NCAA,DI,Unknown
+TM_1326,Portland Pilots,1,NCAA,DI,Unknown
+TM_1327,Portland St. Vikings,1,NCAA,DI,Unknown
+TM_1328,Prairie View Lady Panthers,1,NCAA,DI,Unknown
+TM_1329,Presbyterian Blue Hose,1,NCAA,DI,Unknown
+TM_1330,Princeton Tigers,1,NCAA,DI,Unknown
+TM_1331,Providence Friars,1,NCAA,DI,Unknown
+TM_1332,Purdue Boilermakers,1,NCAA,DI,Unknown
+TM_1333,Purdue Fort Wayne Mastodons,1,NCAA,DI,Unknown
+TM_1334,Quinnipiac Bobcats,1,NCAA,DI,Unknown
+TM_1335,Radford Highlanders,1,NCAA,DI,Unknown
+TM_1336,Rhode Island Rams,1,NCAA,DI,Unknown
+TM_1337,Rice Owls,1,NCAA,DI,Unknown
+TM_1338,Rider Broncs,1,NCAA,DI,Unknown
+TM_1339,Robert Morris Colonials,1,NCAA,DI,Unknown
+TM_1340,Rutgers Scarlet Knights,1,NCAA,DI,Unknown
+TM_1341,Sacramento St. Hornets,1,NCAA,DI,Unknown
+TM_1342,Sacred Heart Pioneers,1,NCAA,DI,Unknown
+TM_1343,Saint Francis (PA) The Red Flash,1,NCAA,DI,Unknown
+TM_1344,Saint Louis Billikens,1,NCAA,DI,Unknown
+TM_1345,Saint Mary's (CA) Gaels,1,NCAA,DI,Unknown
+TM_1346,Saint Peter's Peacocks,1,NCAA,DI,Unknown
+TM_1347,Sam Houston Bearkats,1,NCAA,DI,Unknown
+TM_1348,Samford Bulldogs,1,NCAA,DI,Unknown
+TM_1349,San Diego Toreros,1,NCAA,DI,Unknown
+TM_1350,San Diego St. Aztecs,1,NCAA,DI,Unknown
+TM_1351,San Francisco Dons,1,NCAA,DI,Unknown
+TM_1352,San Jose St. Spartans,1,NCAA,DI,Unknown
+TM_1353,Santa Clara Broncos,1,NCAA,DI,Unknown
+TM_1354,Savannah St. Lady Tigers,1,NCAA,DI,Unknown
+TM_1355,Seattle U Redhawks,1,NCAA,DI,Unknown
+TM_1356,Seton Hall Pirates,1,NCAA,DI,Unknown
+TM_1357,SFA Ladyjacks,1,NCAA,DI,Unknown
+TM_1358,Siena Saints,1,NCAA,DI,Unknown
+TM_1359,SIUE Cougars,1,NCAA,DI,Unknown
+TM_1360,SMU Mustangs,1,NCAA,DI,Unknown
+TM_1361,South Alabama Jaguars,1,NCAA,DI,Unknown
+TM_1362,South Carolina Gamecocks,1,NCAA,DI,Unknown
+TM_1363,South Carolina St. Lady Bulldogs,1,NCAA,DI,Unknown
+TM_1364,South Dakota Coyotes,1,NCAA,DI,Unknown
+TM_1365,South Dakota St. Jackrabbits,1,NCAA,DI,Unknown
+TM_1366,South Fla. Bulls,1,NCAA,DI,Unknown
+TM_1367,Southeast Mo. St. Redhawks,1,NCAA,DI,Unknown
+TM_1368,Southeastern La. Lady Lions,1,NCAA,DI,Unknown
+TM_1369,Southern California Women of Troy,1,NCAA,DI,Unknown
+TM_1370,Southern Ill. Salukis,1,NCAA,DI,Unknown
+TM_1371,Southern Miss. Golden Eagles,1,NCAA,DI,Unknown
+TM_1372,Southern U. Lady Jaguars,1,NCAA,DI,Unknown
+TM_1373,Southern Utah Thunderbirds,1,NCAA,DI,Unknown
+TM_1374,St. Francis Brooklyn Terriers,1,NCAA,DI,Unknown
+TM_1375,St. John's (NY) Red Storm,1,NCAA,DI,Unknown
+TM_1376,Stanford Cardinal,1,NCAA,DI,Unknown
+TM_1377,Stetson Hatters,1,NCAA,DI,Unknown
+TM_1378,Stony Brook Seawolves,1,NCAA,DI,Unknown
+TM_1379,Syracuse Orange,1,NCAA,DI,Unknown
+TM_1380,TCU Horned Frogs,1,NCAA,DI,Unknown
+TM_1381,Temple Owls,1,NCAA,DI,Unknown
+TM_1382,Tennessee Volunteers,1,NCAA,DI,Unknown
+TM_1383,Tennessee St. Lady Tigers,1,NCAA,DI,Unknown
+TM_1384,Tennessee Tech Golden Eagles,1,NCAA,DI,Unknown
+TM_1385,Texas Longhorns,1,NCAA,DI,Unknown
+TM_1386,Texas A&M Aggies,1,NCAA,DI,Unknown
+TM_1387,Texas Southern Lady Tigers,1,NCAA,DI,Unknown
+TM_1388,Texas St. Bobcats,1,NCAA,DI,Unknown
+TM_1389,Texas Tech Red Raiders,1,NCAA,DI,Unknown
+TM_1390,"The Citadel Bulldogs, Cadets",1,NCAA,DI,Unknown
+TM_1391,Toledo Rockets,1,NCAA,DI,Unknown
+TM_1392,Towson Tigers,1,NCAA,DI,Unknown
+TM_1393,Troy Trojans,1,NCAA,DI,Unknown
+TM_1394,Tulane Green Wave,1,NCAA,DI,Unknown
+TM_1395,Tulsa Golden Hurricane,1,NCAA,DI,Unknown
+TM_1396,UAB Blazers,1,NCAA,DI,Unknown
+TM_1397,UC Davis Aggies,1,NCAA,DI,Unknown
+TM_1398,UC Irvine Anteaters,1,NCAA,DI,Unknown
+TM_1399,UC Riverside Highlanders,1,NCAA,DI,Unknown
+TM_1400,UC Santa Barbara Gauchos,1,NCAA,DI,Unknown
+TM_1401,UCF Knights,1,NCAA,DI,Unknown
+TM_1402,UCLA Bruins,1,NCAA,DI,Unknown
+TM_1403,UConn Huskies,1,NCAA,DI,Unknown
+TM_1404,UIC Flames,1,NCAA,DI,Unknown
+TM_1405,UIW Cardinals,1,NCAA,DI,Unknown
+TM_1406,ULM Warhawks,1,NCAA,DI,Unknown
+TM_1407,UMass Lowell River Hawks,1,NCAA,DI,Unknown
+TM_1408,UMBC Retrievers,1,NCAA,DI,Unknown
+TM_1409,UMES Hawks,1,NCAA,DI,Unknown
+TM_1410,UNC Asheville Bulldogs,1,NCAA,DI,Unknown
+TM_1411,UNC Greensboro Spartans,1,NCAA,DI,Unknown
+TM_1412,UNCW Seahawks,1,NCAA,DI,Unknown
+TM_1413,UNI Panthers,1,NCAA,DI,Unknown
+TM_1414,UNLV Lady Rebels,1,NCAA,DI,Unknown
+TM_1415,USC Upstate Spartans,1,NCAA,DI,Unknown
+TM_1416,UT Arlington Mavericks,1,NCAA,DI,Unknown
+TM_1417,UT Martin Skyhawks,1,NCAA,DI,Unknown
+TM_1418,Utah Utes,1,NCAA,DI,Unknown
+TM_1419,Utah St. Aggies,1,NCAA,DI,Unknown
+TM_1420,Utah Valley Wolverines,1,NCAA,DI,Unknown
+TM_1421,UTEP Miners,1,NCAA,DI,Unknown
+TM_1422,UTRGV Vaqueros,1,NCAA,DI,Unknown
+TM_1423,UTSA Roadrunners,1,NCAA,DI,Unknown
+TM_1424,Valparaiso Beacons,1,NCAA,DI,Unknown
+TM_1425,VCU Rams,1,NCAA,DI,Unknown
+TM_1426,Villanova Wildcats,1,NCAA,DI,Unknown
+TM_1427,Virginia Cavaliers,1,NCAA,DI,Unknown
+TM_1428,Virginia Tech Hokies,1,NCAA,DI,Unknown
+TM_1429,Wake Forest Demon Deacons,1,NCAA,DI,Unknown
+TM_1430,Washington Huskies,1,NCAA,DI,Unknown
+TM_1431,Washington St. Cougars,1,NCAA,DI,Unknown
+TM_1432,Weber St. Wildcats,1,NCAA,DI,Unknown
+TM_1433,West Virginia Mountaineers,1,NCAA,DI,Unknown
+TM_1434,Western Caro. Catamounts,1,NCAA,DI,Unknown
+TM_1435,Western Ill. Leathernecks,1,NCAA,DI,Unknown
+TM_1436,Western Ky. Lady Toppers,1,NCAA,DI,Unknown
+TM_1437,Western Mich. Broncos,1,NCAA,DI,Unknown
+TM_1438,Wichita St. Shockers,1,NCAA,DI,Unknown
+TM_1439,William & Mary Tribe,1,NCAA,DI,Unknown
+TM_1440,Winthrop Eagles,1,NCAA,DI,Unknown
+TM_1441,Wisconsin Badgers,1,NCAA,DI,Unknown
+TM_1442,Wofford Terriers,1,NCAA,DI,Unknown
+TM_1443,Wright St. Raiders,1,NCAA,DI,Unknown
+TM_1444,Wyoming Cowgirls,1,NCAA,DI,Unknown
+TM_1445,Xavier Musketeers,1,NCAA,DI,Unknown
+TM_1446,Yale Bulldogs,1,NCAA,DI,Unknown
+TM_1447,Youngstown St. Penguins,1,NCAA,DI,Unknown
+TM_1448,Merrimack Warriors,1,NCAA,DI,Unknown
+TM_1449,Florida St.,1,NCAA,DI,Unknown
+TM_1450,Miami (FL),1,NCAA,DI,Unknown
+TM_1451,NC State,1,NCAA,DI,Unknown
+TM_1452,FGCU,1,NCAA,DI,Unknown
+TM_1453,Kennesaw St.,1,NCAA,DI,Unknown
+TM_1454,North Ala.,1,NCAA,DI,Unknown
+TM_1455,Stetson,1,NCAA,DI,Unknown
+TM_1456,NJIT,1,NCAA,DI,Unknown
+TM_1457,UAlbany,1,NCAA,DI,Unknown
+TM_1458,UMBC,1,NCAA,DI,Unknown
+TM_1459,Saint Louis,1,NCAA,DI,Unknown
+TM_1460,VCU,1,NCAA,DI,Unknown
+TM_1461,Iowa St.,1,NCAA,DI,Unknown
+TM_1462,Kansas St.,1,NCAA,DI,Unknown
+TM_1463,TCU,1,NCAA,DI,Unknown
+TM_1464,St. John's (NY),1,NCAA,DI,Unknown
+TM_1465,UConn,1,NCAA,DI,Unknown
+TM_1466,Eastern Wash.,1,NCAA,DI,Unknown
+TM_1467,Idaho St.,1,NCAA,DI,Unknown
+TM_1468,Montana St.,1,NCAA,DI,Unknown
+TM_1469,Northern Ariz.,1,NCAA,DI,Unknown
+TM_1470,Northern Colo.,1,NCAA,DI,Unknown
+TM_1471,Portland St.,1,NCAA,DI,Unknown
+TM_1472,Sacramento St.,1,NCAA,DI,Unknown
+TM_1473,Weber St.,1,NCAA,DI,Unknown
+TM_1474,Charleston So.,1,NCAA,DI,Unknown
+TM_1475,UNC Asheville,1,NCAA,DI,Unknown
+TM_1476,USC Upstate,1,NCAA,DI,Unknown
+TM_1477,Michigan St.,1,NCAA,DI,Unknown
+TM_1478,Ohio St.,1,NCAA,DI,Unknown
+TM_1479,Penn St.,1,NCAA,DI,Unknown
+TM_1480,Col. of Charleston,1,NCAA,DI,Unknown
+TM_1481,UNCW,1,NCAA,DI,Unknown
+TM_1482,Charlotte,1,NCAA,DI,Unknown
+TM_1483,FIU,1,NCAA,DI,Unknown
+TM_1484,Fla. Atlantic,1,NCAA,DI,Unknown
+TM_1485,Middle Tenn.,1,NCAA,DI,Unknown
+TM_1486,Old Dominion,1,NCAA,DI,Unknown
+TM_1487,Southern Miss.,1,NCAA,DI,Unknown
+TM_1488,UAB,1,NCAA,DI,Unknown
+TM_1489,UTEP,1,NCAA,DI,Unknown
+TM_1490,UTSA,1,NCAA,DI,Unknown
+TM_1491,Western Ky.,1,NCAA,DI,Unknown
+TM_1492,Cleveland St.,1,NCAA,DI,Unknown
+TM_1493,Green Bay,1,NCAA,DI,Unknown
+TM_1494,IU Indy,1,NCAA,DI,Unknown
+TM_1495,Milwaukee,1,NCAA,DI,Unknown
+TM_1496,Northern Ky.,1,NCAA,DI,Unknown
+TM_1497,Oakland,1,NCAA,DI,Unknown
+TM_1498,Purdue Fort Wayne,1,NCAA,DI,Unknown
+TM_1499,UIC,1,NCAA,DI,Unknown
+TM_1500,Wright St.,1,NCAA,DI,Unknown
+TM_1501,Youngstown St.,1,NCAA,DI,Unknown
+TM_1502,Ball St.,1,NCAA,DI,Unknown
+TM_1503,Central Mich.,1,NCAA,DI,Unknown
+TM_1504,Eastern Mich.,1,NCAA,DI,Unknown
+TM_1505,Kent St.,1,NCAA,DI,Unknown
+TM_1506,Miami (OH),1,NCAA,DI,Unknown
+TM_1507,NIU,1,NCAA,DI,Unknown
+TM_1508,Western Mich.,1,NCAA,DI,Unknown
+TM_1509,Coppin St.,1,NCAA,DI,Unknown
+TM_1510,Delaware St.,1,NCAA,DI,Unknown
+TM_1511,Morgan St.,1,NCAA,DI,Unknown
+TM_1512,N.C. A&T,1,NCAA,DI,Unknown
+TM_1513,N.C. Central,1,NCAA,DI,Unknown
+TM_1514,Norfolk St.,1,NCAA,DI,Unknown
+TM_1515,South Carolina St.,1,NCAA,DI,Unknown
+TM_1516,Illinois St.,1,NCAA,DI,Unknown
+TM_1517,Indiana St.,1,NCAA,DI,Unknown
+TM_1518,Missouri St.,1,NCAA,DI,Unknown
+TM_1519,Southern Ill.,1,NCAA,DI,Unknown
+TM_1520,UNI,1,NCAA,DI,Unknown
+TM_1521,Boise St.,1,NCAA,DI,Unknown
+TM_1522,Colorado St.,1,NCAA,DI,Unknown
+TM_1523,Fresno St.,1,NCAA,DI,Unknown
+TM_1524,Nevada,1,NCAA,DI,Unknown
+TM_1525,San Diego St.,1,NCAA,DI,Unknown
+TM_1526,San Jose St.,1,NCAA,DI,Unknown
+TM_1527,UNLV,1,NCAA,DI,Unknown
+TM_1528,Utah St.,1,NCAA,DI,Unknown
+TM_1529,Central Conn. St.,1,NCAA,DI,Unknown
+TM_1530,FDU,1,NCAA,DI,Unknown
+TM_1531,LIU,1,NCAA,DI,Unknown
+TM_1532,St. Francis Brooklyn,1,NCAA,DI,Unknown
+TM_1533,Eastern Ill.,1,NCAA,DI,Unknown
+TM_1534,Eastern Ky.,1,NCAA,DI,Unknown
+TM_1535,Jacksonville St.,1,NCAA,DI,Unknown
+TM_1536,Morehead St.,1,NCAA,DI,Unknown
+TM_1537,Murray St.,1,NCAA,DI,Unknown
+TM_1538,SIUE,1,NCAA,DI,Unknown
+TM_1539,Southeast Mo. St.,1,NCAA,DI,Unknown
+TM_1540,Tennessee St.,1,NCAA,DI,Unknown
+TM_1541,UT Martin,1,NCAA,DI,Unknown
+TM_1542,Arizona St.,1,NCAA,DI,Unknown
+TM_1543,California,1,NCAA,DI,Unknown
+TM_1544,Oregon St.,1,NCAA,DI,Unknown
+TM_1545,Washington St.,1,NCAA,DI,Unknown
+TM_1546,Army West Point,1,NCAA,DI,Unknown
+TM_1547,Loyola Maryland,1,NCAA,DI,Unknown
+TM_1548,Mississippi St.,1,NCAA,DI,Unknown
+TM_1549,Ole Miss,1,NCAA,DI,Unknown
+TM_1550,Alcorn,1,NCAA,DI,Unknown
+TM_1551,Ark.-Pine Bluff,1,NCAA,DI,Unknown
+TM_1552,Grambling,1,NCAA,DI,Unknown
+TM_1553,Jackson St.,1,NCAA,DI,Unknown
+TM_1554,Mississippi Val.,1,NCAA,DI,Unknown
+TM_1555,Prairie View,1,NCAA,DI,Unknown
+TM_1556,Southern U.,1,NCAA,DI,Unknown
+TM_1557,Chattanooga,1,NCAA,DI,Unknown
+TM_1558,ETSU,1,NCAA,DI,Unknown
+TM_1559,UNC Greensboro,1,NCAA,DI,Unknown
+TM_1560,Western Caro.,1,NCAA,DI,Unknown
+TM_1561,A&M-Corpus Christi,1,NCAA,DI,Unknown
+TM_1562,Central Ark.,1,NCAA,DI,Unknown
+TM_1563,McNeese,1,NCAA,DI,Unknown
+TM_1564,Nicholls,1,NCAA,DI,Unknown
+TM_1565,Northwestern St.,1,NCAA,DI,Unknown
+TM_1566,SFA,1,NCAA,DI,Unknown
+TM_1567,Sam Houston,1,NCAA,DI,Unknown
+TM_1568,Southeastern La.,1,NCAA,DI,Unknown
+TM_1569,UIW,1,NCAA,DI,Unknown
+TM_1570,Kansas City,1,NCAA,DI,Unknown
+TM_1571,North Dakota St.,1,NCAA,DI,Unknown
+TM_1572,Omaha,1,NCAA,DI,Unknown
+TM_1573,South Dakota St.,1,NCAA,DI,Unknown
+TM_1574,Western Ill.,1,NCAA,DI,Unknown
+TM_1575,App State,1,NCAA,DI,Unknown
+TM_1576,Arkansas St.,1,NCAA,DI,Unknown
+TM_1577,Ga. Southern,1,NCAA,DI,Unknown
+TM_1578,Georgia St.,1,NCAA,DI,Unknown
+TM_1579,Little Rock,1,NCAA,DI,Unknown
+TM_1580,Texas St.,1,NCAA,DI,Unknown
+TM_1581,ULM,1,NCAA,DI,Unknown
+TM_1582,UT Arlington,1,NCAA,DI,Unknown
+TM_1583,SMU,1,NCAA,DI,Unknown
+TM_1584,South Fla.,1,NCAA,DI,Unknown
+TM_1585,UCF,1,NCAA,DI,Unknown
+TM_1586,Wichita St.,1,NCAA,DI,Unknown
+TM_1587,California Baptist,1,NCAA,DI,Unknown
+TM_1588,Chicago St.,1,NCAA,DI,Unknown
+TM_1589,New Mexico St.,1,NCAA,DI,Unknown
+TM_1590,Seattle U,1,NCAA,DI,Unknown
+TM_1591,Tarleton St.,1,NCAA,DI,Unknown
+TM_1592,UTRGV,1,NCAA,DI,Unknown
+TM_1593,Utah Valley,1,NCAA,DI,Unknown
+TM_1594,LMU (CA),1,NCAA,DI,Unknown
+TM_1595,Pacific,1,NCAA,DI,Unknown
+TM_1596,Saint Mary's (CA),1,NCAA,DI,Unknown
+TM_1597,CSU Bakersfield,1,NCAA,DI,Unknown
+TM_1598,CSUN,1,NCAA,DI,Unknown
+TM_1599,Cal Poly,1,NCAA,DI,Unknown
+TM_1600,Cal St. Fullerton,1,NCAA,DI,Unknown
+TM_1601,Long Beach St.,1,NCAA,DI,Unknown
+TM_1602,Saint Peter's,1,NCAA,DI,Unknown
+TM_1603,UMES,1,NCAA,DI,Unknown
+TM_1604,Saint Francis,1,NCAA,DI,Unknown
+TM_1605,Alabama St.,1,NCAA,DI,Unknown
+TM_1606,St. Thomas (MN),1,NCAA,DI,Unknown
+TM_1607,ITAMBÉ MINAS,5,Superliga Feminina,Pro,Unknown
+TM_1608,ESPORTE CLUBE PINHEIROS,5,Superliga Feminina,Pro,Unknown
+TM_1609,CURITIBA VÔLEI,5,Superliga Feminina,Pro,Unknown
+TM_1610,SÃO CAETANO,5,Superliga Feminina,Pro,Unknown
+TM_1612,SÃO JOSE DOS PINHAIS/AIEL,5,Superliga Feminina,Pro,Unknown
+TM_1613,COUNTRY CLUB VALINHOS,5,Superliga Feminina,Pro,Unknown
+TM_1614,ABEL MODA VOLEI,5,Superliga Feminina,Pro,Unknown
+TM_1615,VOLEI NESTLE,5,Superliga Feminina,Pro,Unknown
+TM_1616,RENATA VALINHOS/COUNTRY,5,Superliga Feminina,Pro,Unknown
+TM_1619,SESI-SP,5,Superliga Feminina,Pro,Unknown
+TM_1620,VOLEI BALNEARIO CAMBORIU,5,Superliga Feminina,Pro,Unknown
+TM_1621,MINAS TENIS CLUBE,5,Superliga Feminina,Pro,Unknown
+TM_1625,Schweriner SC,4,1. Volleyball Bundesliga Women,Pro,Unknown
+TM_1626,Rote Raben Vilsbiburg,4,1. Volleyball Bundesliga Women,Pro,Unknown
+TM_1627,VCO Berlin,4,1. Volleyball Bundesliga Women,Pro,Unknown
+TM_1629,Köpenicker SC Berlin,4,1. Volleyball Bundesliga Women,Pro,Unknown
+TM_1630,NawaRo Straubing,4,1. Volleyball Bundesliga Women,Pro,Unknown
+TM_1631,VT Aurubis Hamburg,4,1. Volleyball Bundesliga Women,Pro,Unknown
+TM_1633,SV Sinsheim,4,1. Volleyball Bundesliga Women,Pro,Unknown
+TM_1634,SWE Volley-Team,4,1. Volleyball Bundesliga Women,Pro,Unknown
+TM_1635,Allgäu Team Sonthofen,4,1. Volleyball Bundesliga Women,Pro,Unknown
+TM_1637,VC Olympia Berlin,4,1. Volleyball Bundesliga Women,Pro,Unknown
+TM_1638,VC Neuwied 77,4,1. Volleyball Bundesliga Women,Pro,Unknown
+TM_1639,Quimper,9,Ligue A Féminine (Saforelle Power 6),Pro,Unknown
+TM_1642,Evreux,9,Ligue A Féminine (Saforelle Power 6),Pro,Unknown
+TM_1643,St-Dié,9,Ligue A Féminine (Saforelle Power 6),Pro,Unknown
+TM_1645,Hainaut,9,Ligue A Féminine (Saforelle Power 6),Pro,Unknown
+TM_1647,Istres,9,Ligue A Féminine (Saforelle Power 6),Pro,Unknown
+TM_1648,Vannes,9,Ligue A Féminine (Saforelle Power 6),Pro,Unknown
+TM_1650,St-Raphaël,9,Ligue A Féminine (Saforelle Power 6),Pro,Unknown
+TM_1653,SAINT RAPHAËL VAR VB,9,Ligue A Féminine (Saforelle Power 6),Pro,Unknown
+TM_1655,SF PARIS SC,9,Ligue A Féminine (Saforelle Power 6),Pro,Unknown
+TM_1657,MOUGINS,9,Ligue A Féminine (Saforelle Power 6),Pro,Unknown
+TM_1663,JAAMSA,10,Liga Peruana de Vóley Femenino,Pro,Unknown
+TM_1664,SUMAK SELVA,10,Liga Peruana de Vóley Femenino,Pro,Unknown
+TM_1665,CLUB TUPAC AMARU,10,Liga Peruana de Vóley Femenino,Pro,Unknown
+TM_1669,DEP. WANKA,10,Liga Peruana de Vóley Femenino,Pro,Unknown
+TM_1670,DEP. SOAN,10,Liga Peruana de Vóley Femenino,Pro,Unknown
+TM_1671,MOLIVOLEIBOL,10,Liga Peruana de Vóley Femenino,Pro,Unknown
+TM_1672,Team Perú,10,Liga Peruana de Vóley Femenino,Pro,Unknown
+TM_1674,HALKBANK,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1675,SERAMİKSAN,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1676,ÇANAKKALE BLD.,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1678,SARIYER BLD.,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1679,İDMAN OCAĞI,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1680,BURSA B.ŞEHİR BLD.,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1681,ECZACIBAŞI,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1683,KAMEROĞLU BEYLİKDÜZÜ VOL.İHT.,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1684,KAMEROĞLU BEYLİKDÜZÜ VOLEYBOL İHTİSAS,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1685,AYDIN B.ŞEHİR BLD.,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1687,KARAYOLLARI,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1690,ATLASGLOBAL YEŞİLYURT,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1691,PTT,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1692,ÇAN GENÇLİK KALE SPOR,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1693,SİSTEM9 YEŞİLYURT,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1694,BOLU BLD.,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1695,MERT GRUP SİGORTA,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1696,ÇUKUROVA BLD. ADANA DEMİRSPOR,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1697,SİGORTA SHOP,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1698,Vbc Èpiù Casalmaggiore,11,Serie A1 (Lega Volley Femminile),Pro,Unknown
+TM_1699,Saugella Monza,11,Serie A1 (Lega Volley Femminile),Pro,Unknown
+TM_1700,Bosca S.Bernardo Cuneo,11,Serie A1 (Lega Volley Femminile),Pro,Unknown
+TM_1701,Delta Despar Trentino,11,Serie A1 (Lega Volley Femminile),Pro,Unknown
+TM_1702,Banca Valsabbina Millenium Brescia,11,Serie A1 (Lega Volley Femminile),Pro,Unknown
+TM_1703,Vero Volley Monza,11,Serie A1 (Lega Volley Femminile),Pro,Unknown
+TM_1704,Acqua & Sapone Roma Volley Club,11,Serie A1 (Lega Volley Femminile),Pro,Unknown
+TM_1705,Vbc Trasporti Pesanti Casalmaggiore,11,Serie A1 (Lega Volley Femminile),Pro,Unknown
+TM_1706,Cbf Balducci Hr Macerata,11,Serie A1 (Lega Volley Femminile),Pro,Unknown
+TM_1707,Trasportipesanti Casalmaggiore,11,Serie A1 (Lega Volley Femminile),Pro,Unknown
+TM_1708,Cuneo Granda S.Bernardo,11,Serie A1 (Lega Volley Femminile),Pro,Unknown
+TM_1709,Itas Trentino,11,Serie A1 (Lega Volley Femminile),Pro,Unknown
+TM_1710,Omag-Mt San Giovanni In M.No,11,Serie A1 (Lega Volley Femminile),Pro,Unknown
+TM_1711,Honda Cuneo Granda Volley,11,Serie A1 (Lega Volley Femminile),Pro,Unknown
+TM_1712,Omag Consolini Volley 1907,11,Serie A1 (Lega Volley Femminile),Pro,Unknown
+TM_1713,Laica Cioccolato Uyba,11,Serie A1 (Lega Volley Femminile),Pro,Unknown
+TM_1714,Granda Volley Cuneo,11,Serie A1 (Lega Volley Femminile),Pro,Unknown
+TM_1715,NEC,13,SV.League Women,Pro,Unknown
+TM_1716,AGEO,13,SV.League Women,Pro,Unknown
+TM_1717,PFU,13,SV.League Women,Pro,Unknown
+TM_1718,TORAYshiga,13,SV.League Women,Pro,Unknown
+TM_1719,SAGA HM,13,SV.League Women,Pro,Unknown
+TM_1720,A AICHI,13,SV.League Women,Pro,Unknown
+TM_1721,TOYAMA,13,SV.League Women,Pro,Unknown
+TM_1735,KEÇİÖREN BELEDİYESİ SİGORTA SHOP,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1736,ECZACIBAŞI PERON İSTANBUL,6,Vodafone Sultanlar Ligi,Pro,Unknown
+TM_1737,SİNNADA HOTELS AFYON BLD. YÜNTAŞ,6,Vodafone Sultanlar Ligi,Pro,Unknown
