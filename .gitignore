@@ -1,0 +1,26 @@
+﻿# Deny all files by default so scripts, DBs, and raw files cannot be committed
+*
+
+# Allowlist public repo metadata and data/v1 shards only
+!.gitignore
+!README.md
+!data/
+!data/v1/
+!data/v1/**
+
+# Hard-block sensitive extensions and PAVE internals anywhere in the repo
+*.py
+*.pyc
+*.db
+*.sqlite
+*.sqlite3
+*.dvw
+*.csv
+*.xlsx
+*.xls
+*.bak
+*.env
+.env*
+*.key
+*.pem
+*aging_curves*
