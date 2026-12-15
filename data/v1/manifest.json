@@ -1,10 +1,10 @@
 {
   "version": "v1",
-  "generated_utc": "2026-12-15T16:26:16Z",
-  "source_db": "volleyball_stats_v2.db",
+  "generated_utc": "2026-12-15T16:48:41Z",
+  "source_db": "volleyball_stats_v3.db",
   "sharding_strategy": {
     "player_shards": "bucketed_250_per_file",
-    "shard_count": 129,
+    "shard_count": 131,
     "team_standings": "by_league_id",
     "team_profiles": "one_file_per_team_id",
     "leaderboards": "precomputed_top_100_per_league_season_position",
@@ -12,19 +12,19 @@
     "lookup_field_in_index": "sh"
   },
   "counts": {
-    "players": 32054,
-    "season_rows": 75046,
-    "teams": 874,
-    "team_files": 874,
-    "leagues": 10,
-    "leaderboard_files": 91,
-    "projection_rows": 178074,
+    "players": 32540,
+    "season_rows": 76744,
+    "teams": 917,
+    "team_files": 917,
+    "leagues": 11,
+    "leaderboard_files": 101,
+    "projection_rows": 61857,
     "historical_projection_rows": 115602,
     "backtest_rows": 137,
-    "players_with_comps": 31405,
-    "players_with_match_splits": 21292,
-    "total_files_generated": 1479,
-    "total_gzip_mb": 70.12
+    "players_with_comps": 22392,
+    "players_with_match_splits": 20735,
+    "total_files_generated": 1535,
+    "total_gzip_mb": 49.4
   },
   "files": {
     "players_index": "index/players.json.gz",
