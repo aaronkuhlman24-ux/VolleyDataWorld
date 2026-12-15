@@ -1,10 +1,10 @@
 {
   "version": "v1",
-  "generated_utc": "2026-12-11T22:24:49Z",
+  "generated_utc": "2026-12-15T13:43:43Z",
   "source_db": "volleyball_stats_v2.db",
   "sharding_strategy": {
     "player_shards": "bucketed_250_per_file",
-    "shard_count": 120,
+    "shard_count": 129,
     "team_standings": "by_league_id",
     "team_profiles": "one_file_per_team_id",
     "leaderboards": "precomputed_top_100_per_league_season_position",
@@ -12,19 +12,19 @@
     "lookup_field_in_index": "sh"
   },
   "counts": {
-    "players": 29778,
-    "season_rows": 68224,
-    "teams": 1482,
-    "team_files": 1482,
+    "players": 32054,
+    "season_rows": 75046,
+    "teams": 1489,
+    "team_files": 1489,
     "leagues": 10,
-    "leaderboard_files": 86,
+    "leaderboard_files": 91,
     "projection_rows": 178074,
     "historical_projection_rows": 115602,
     "backtest_rows": 137,
-    "players_with_comps": 29777,
+    "players_with_comps": 31405,
     "players_with_match_splits": 21292,
-    "total_files_generated": 2055,
-    "total_gzip_mb": 67.8
+    "total_files_generated": 2094,
+    "total_gzip_mb": 69.76
   },
   "files": {
     "players_index": "index/players.json.gz",
@@ -45,7 +45,7 @@
     "null_means_unavailable": true,
     "data_tier_is_season_dependent": true,
     "sv_league_2024_2025_setpaa_is_null": true,
-    "poland_excluded_until_v3": true,
+    "poland_excluded_until_v3": false,
     "unavailable_fields": [
       "swing_hand",
       "serve_hand",
