@@ -1,6 +1,6 @@
 {
   "version": "v1",
-  "generated_utc": "2026-12-15T15:43:30Z",
+  "generated_utc": "2026-12-15T15:57:15Z",
   "source_db": "volleyball_stats_v2.db",
   "sharding_strategy": {
     "player_shards": "bucketed_250_per_file",
@@ -14,8 +14,8 @@
   "counts": {
     "players": 32054,
     "season_rows": 75046,
-    "teams": 1489,
-    "team_files": 1489,
+    "teams": 874,
+    "team_files": 874,
     "leagues": 10,
     "leaderboard_files": 91,
     "projection_rows": 178074,
@@ -23,8 +23,8 @@
     "backtest_rows": 137,
     "players_with_comps": 31405,
     "players_with_match_splits": 21292,
-    "total_files_generated": 2094,
-    "total_gzip_mb": 69.76
+    "total_files_generated": 1479,
+    "total_gzip_mb": 69.81
   },
   "files": {
     "players_index": "index/players.json.gz",
