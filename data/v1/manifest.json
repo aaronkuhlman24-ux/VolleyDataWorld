@@ -59,5 +59,28 @@
       "rules_notes",
       "travel_load"
     ]
-  }
+  },
+  "patterns": {
+    "pave_leaderboards": "leaderboards/pave_{target_season}.json.gz",
+    "conference_leaderboards": "leaderboards/conferences/league_{league_id}_{season_id}/{conference_slug}.json.gz",
+    "conference_career_leaderboards": "leaderboards/conferences/career_league_{league_id}/{conference_slug}.json.gz",
+    "pave_conference_leaderboards": "leaderboards/conferences/pave_{target_season}/{conference_slug}.json.gz"
+  },
+  "pave_leaderboard_seasons": [
+    "2011",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026",
+    "2027"
+  ]
 }
