@@ -1,6 +1,6 @@
 {
   "version": "v1",
-  "generated_utc": "2026-12-15T22:20:31Z",
+  "generated_utc": "2026-12-17T03:55:37Z",
   "source_db": "volleyball_stats_v3.db",
   "sharding_strategy": {
     "player_shards": "bucketed_250_per_file",
@@ -24,7 +24,7 @@
     "players_with_comps": 22323,
     "players_with_match_splits": 20735,
     "total_files_generated": 1535,
-    "total_gzip_mb": 49.64
+    "total_gzip_mb": 49.83
   },
   "files": {
     "players_index": "index/players.json.gz",
@@ -61,9 +61,9 @@
     ]
   },
   "patterns": {
-    "pave_leaderboards": "leaderboards/pave_{target_season}.json.gz",
     "conference_leaderboards": "leaderboards/conferences/league_{league_id}_{season_id}/{conference_slug}.json.gz",
     "conference_career_leaderboards": "leaderboards/conferences/career_league_{league_id}/{conference_slug}.json.gz",
+    "pave_leaderboards": "leaderboards/pave_{target_season}.json.gz",
     "pave_conference_leaderboards": "leaderboards/conferences/pave_{target_season}/{conference_slug}.json.gz"
   },
   "pave_leaderboard_seasons": [
