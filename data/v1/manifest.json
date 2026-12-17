@@ -1,6 +1,6 @@
 {
   "version": "v1",
-  "generated_utc": "2026-12-17T11:56:02Z",
+  "generated_utc": "2026-12-17T12:23:56Z",
   "source_db": "volleyball_stats_v3.db",
   "sharding_strategy": {
     "player_shards": "bucketed_250_per_file",
@@ -24,7 +24,7 @@
     "players_with_comps": 22337,
     "players_with_match_splits": 20735,
     "total_files_generated": 1550,
-    "total_gzip_mb": 49.76
+    "total_gzip_mb": 49.79
   },
   "files": {
     "players_index": "index/players.json.gz",
