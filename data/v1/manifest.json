@@ -1,10 +1,10 @@
 {
   "version": "v1",
-  "generated_utc": "2026-12-17T03:55:37Z",
+  "generated_utc": "2026-12-17T11:56:02Z",
   "source_db": "volleyball_stats_v3.db",
   "sharding_strategy": {
     "player_shards": "bucketed_250_per_file",
-    "shard_count": 131,
+    "shard_count": 136,
     "team_standings": "by_league_id",
     "team_profiles": "one_file_per_team_id",
     "leaderboards": "precomputed_top_100_per_league_season_position",
@@ -12,19 +12,19 @@
     "lookup_field_in_index": "sh"
   },
   "counts": {
-    "players": 32540,
-    "season_rows": 76744,
+    "players": 33917,
+    "season_rows": 75679,
     "teams": 917,
     "team_files": 917,
     "leagues": 11,
     "leaderboard_files": 101,
-    "projection_rows": 61857,
+    "projection_rows": 61854,
     "historical_projection_rows": 115602,
     "backtest_rows": 137,
-    "players_with_comps": 22323,
+    "players_with_comps": 22337,
     "players_with_match_splits": 20735,
-    "total_files_generated": 1535,
-    "total_gzip_mb": 49.83
+    "total_files_generated": 1550,
+    "total_gzip_mb": 49.76
   },
   "files": {
     "players_index": "index/players.json.gz",
@@ -59,28 +59,5 @@
       "rules_notes",
       "travel_load"
     ]
-  },
-  "patterns": {
-    "conference_leaderboards": "leaderboards/conferences/league_{league_id}_{season_id}/{conference_slug}.json.gz",
-    "conference_career_leaderboards": "leaderboards/conferences/career_league_{league_id}/{conference_slug}.json.gz",
-    "pave_leaderboards": "leaderboards/pave_{target_season}.json.gz",
-    "pave_conference_leaderboards": "leaderboards/conferences/pave_{target_season}/{conference_slug}.json.gz"
-  },
-  "pave_leaderboard_seasons": [
-    "2011",
-    "2014",
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026",
-    "2027"
-  ]
+  }
 }
