@@ -1,6 +1,6 @@
 {
   "version": "v1",
-  "generated_utc": "2026-12-17T12:23:56Z",
+  "generated_utc": "2026-12-17T12:28:37Z",
   "source_db": "volleyball_stats_v3.db",
   "sharding_strategy": {
     "player_shards": "bucketed_250_per_file",
